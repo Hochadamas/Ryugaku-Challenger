@@ -1,0 +1,1 @@
+window.TRANSLATIONS_EN =

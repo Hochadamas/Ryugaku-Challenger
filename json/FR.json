@@ -1,0 +1,1092 @@
+{
+  "head_content":[
+  {
+    "index": {
+      "title":"Ryugaku Challenger 「留学チャレンジャー」 | Guide complet pour étudiants au Japon",
+      "meta_description":"Guide complet pour étudiants au Japon : logement, démarches administratives, vie quotidienne, études et conseils pour réussir son installation."
+    },
+
+    "chapter1": {
+      "title":"Ryugaku Challenger 「留学チャレンジャー」 | Logement étudiant au Japon - Guide location et sharehouse",
+      "meta_description":"Logement étudiant au Japon : sharehouse, dortoir, famille d'accueil, appartement, contrat de location, transport et budget."
+    },
+
+    "chapter2": {
+      "title":"Ryugaku Challenger 「留学チャレンジャー」 | Démarches administratives au Japon pour étudiants",
+      "meta_description":"Démarches administratives au Japon : mairie, assurance santé, carte My Number, compte bancaire et inscription obligatoire."
+    },
+
+    "chapter3": {
+      "title":"Ryugaku Challenger 「留学チャレンジャー」 | S'adapter à la vie au Japon en tant qu'étudiant",
+      "meta_description":"S'adapter à la vie au Japon : culture, habitudes quotidiennes, communication et intégration pour étudiants étrangers."
+    },
+
+    "chapter4": {
+      "title":"Ryugaku Challenger 「留学チャレンジャー」 | Vie étudiante au Japon - Études et travail à temps partiel",
+      "meta_description":"Vie étudiante au Japon : études, organisation, travail à temps partiel, gestion du temps et réussite académique."
+    },
+
+    "chapter5": {
+      "title":"Ryugaku Challenger 「留学チャレンジャー」 | Système de santé au Japon pour étudiants étrangers",
+      "meta_description":"Système de santé au Japon : cliniques, hôpitaux, ordonnances, pharmacie et assurance pour étudiants étrangers."
+    },
+    "contact": {
+  "title": "Ryugaku Challenger 「留学チャレンジャー」 | Contact",
+  "meta_description": "Contacter @Hocha et découvrir le projet Ryugaku Challenger. Présentation, informations et moyens de contact."
+},
+"privacy_page": {
+  "title": "Ryugaku Challenger 「留学チャレンジャー」 | Politique de confidentialité",
+  "meta_description": "Politique de confidentialité : informations sur la protection des données, cookies, Google Forms et éventuelle utilisation de Google AdSense."
+}
+
+
+  }
+]
+,
+  "header_nav": {
+    "home": "Accueil",
+    "chapters": "Chapitres",
+    "links": "Liens"
+  },
+
+  "links": {
+    "title": "Liens ",
+    "items": [
+      {
+        "title": "Sharehouse 180",
+        "url": "https://www.sharehouse180.net",
+        "category": "Logement",
+        "icon": "sharehouse180-net.webp"
+      },
+      {
+        "title": "Sakura House",
+        "url": "https://www.sakura-house.com",
+        "category": "Logement",
+        "icon": "sakura-house-com.webp"
+      },
+      {
+        "title": "Urban Terrace",
+        "url": "https://urbanterrace.jp",
+        "category": "Logement",
+        "icon": "urbanterrace.webp"
+      },
+      {
+        "title": "Leopalace21",
+        "url": "https://www.leopalace21.com",
+        "category": "Logement",
+        "icon": "leopalace21-com.webp"
+      },
+      {
+        "title": "SUUMO",
+        "url": "https://suumo.jp",
+        "category": "Logement",
+        "icon": "summo-jp.webp"
+      },
+      {
+        "title": "Japan Guide",
+        "url": "https://www.japan-guide.com",
+        "category": "Logement",
+        "icon": "japan-guide-com.webp"
+      },
+      {
+        "title": "Ambassade du Japon",
+        "url": "https://www.fr.emb-japan.go.jp/itpr_fr/visas-demarches.html",
+        "category": "Administratif",
+        "icon": "fr-emb-japan-go-jp.webp"
+      },
+      {
+        "title": "Immigration (ISA)",
+        "url": "https://www.moj.go.jp/isa/",
+        "category": "Administratif",
+        "icon": "moj-go-jp.webp"
+      },
+      {
+        "title": "Visa - Changement / Renouvellement",
+        "url": "https://www.moj.go.jp/isa/applications/procedures/index.html",
+        "category": "Administratif",
+        "icon": "moj-go-jp.webp"
+      },
+      {
+        "title": "Carte My Number",
+        "url": "https://www.kojinbango-card.go.jp",
+        "category": "Administratif",
+        "icon": "kojinbango-card-go-jp.webp"
+      },
+      {
+        "title": "MEXT",
+        "url": "https://www.mext.go.jp",
+        "category": "Étudiants",
+        "icon": "mext-go-jp.webp"
+      },
+      {
+        "title": "JASSO",
+        "url": "https://www.jasso.go.jp",
+        "category": "Étudiants",
+        "icon": "jasso-go-jp.webp"
+      },
+      {
+        "title": "JETRO - Vivre au Japon",
+        "url": "https://www.jetro.go.jp/life",
+        "category": "Étudiants",
+        "icon": "jetro-jp.webp"
+      },
+      {
+        "title": "Aide résidents étrangers",
+        "url": "https://www.isa.go.jp/ja/support_portal/index.html",
+        "category": "Vivre au Japon",
+        "icon": "isa-go-jp.webp"
+      },
+      {
+        "title": "Yahoo Transit",
+        "url": "https://transit.yahoo.co.jp",
+        "category": "Transports",
+        "icon": "transit-yahoo-co-jp.webp"
+      },
+      {
+        "title": "Jorudan",
+        "url": "https://www.jorudan.co.jp",
+        "category": "Transports",
+        "icon": "jorudan-co-jp.webp"
+      },
+      {
+        "title": "NHK Easy Japanese",
+        "url": "https://www.nhk.or.jp/lesson/",
+        "category": "Langue",
+        "icon": "nhk-or-jp.webp"
+      },
+      {
+        "title": "Ministère de la Santé (MHLW)",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411.html",
+        "category": "Santé",
+        "icon": "mhlw-go-jp.webp"
+      }
+    ]
+  },
+  "footer": {
+    "info_title": "Informations",
+    "contact": "Contact",
+    "privacy_policy": "Politique de confidentialité",
+    "copyright": "© Ryugaku Challenger."
+  },
+  "ui": {
+    "language_labels": { "ja": "JA", "en": "EN", "fr": "FR" },
+    "language_flags": {
+      "ja": "https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/1x1/jp.svg",
+      "en": "https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/1x1/us.svg",
+      "fr": "https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/1x1/fr.svg"
+    },
+    "cookie_aria_label": { "ja": "クッキー同意", "en": "Cookie Consent", "fr": "Consentement cookies" },
+    "cookie_accept_label": { "ja": "同意する", "en": "Accept", "fr": "Accepter" }
+  },
+
+"chapter_prev": ["Chapitre précédent"],
+"chapter_next": ["Chapitre suivant"],
+"feedback": [
+                {
+                  "Feedback": "Laisser un avis ⭐",
+                  "feedback_link": "https://docs.google.com/forms/d/e/1FAIpQLSf9itUSup99626Jo6ytCrYVhIN2a5q8MljTsJw_Bmm9EGWLuA/viewform?usp=publish-editor"
+                }
+    ],
+
+  "index": {
+    "title": "Ryugaku Challenger 「留学チャレンジャー」",
+    "site_description": "RyugakuChallenger est un guide général destiné aux étudiants souhaitant étudier au Japon. Il accompagne chaque étape du parcours, des démarches administratives à la vie quotidienne, afin d'aider à mieux comprendre et réussir son projet.",
+    "hero_title": "La vie au Japon - Volume 1 : Le commencement",
+    "presentation_title": "Ryugaku Challengers, bienvenue ! Votre guide pour vivre au Japon",
+    "presentation": "Rendre la vie au Japon plus simple, plus sûre et plus agréable.",
+    "description": "Ce site est un guide destiné aux étudiants étrangers vivant au Japon.\nLa vie au Japon peut être passionnante, mais elle soulève aussi de nombreuses questions et inquiétudes.\nIci, nous expliquons de manière simple et claire les points importants auxquels il faut faire attention.\nConsidérez ce site comme le début de votre aventure au pays du Soleil-Levant.",
+    "visitor_count": {
+      "label": "Visiteurs",
+      "api": "https://api.countapi.xyz/hit/ryugakuchallenger.com/visitors"
+    }
+  },
+  "intro": {
+    "title": "Prologue",
+    "prologue": "Cette histoire pourrait être la vôtre.\nLa nôtre. La leur.\nVous, nous, eux.\nTous projetés dans une vie sur une terre inconnue, avançant sans carte, sans certitude, dans un monde qui offre autant de surprises exaltantes que d'épreuves terrifiantes.\nChaque jour est un combat silencieux.\nChaque choix façonne la suite du voyage.\nNotre objectif n'est pas d'éviter les obstacles, mais d'apprendre à leur faire face. De devenir plus forts.\nD'en apprendre davantage sur les quêtes qui nous attendent, pour avancer avec un esprit clair et un cœur prêt.\n\nCette vie, nous l'avons choisie.\nAlors il n'y a plus qu'une option :\ntout affronter, tout vivre, et continuer d'avancer."
+  },
+  "chapters": [
+    {
+      "number": "Chapitre 1",
+      "title": "Trouver son premier refuge",
+      "image": "images/index/chapters_pics/chapter1.webp"
+    },
+    {
+      "number": "Chapitre 2",
+      "title": "Première épreuve",
+      "image": "images/index/chapters_pics/chapter2.webp"
+    },
+    {
+      "number": "Chapitre 3",
+      "title": "Phase d'adaptation",
+      "image": "images/index/chapters_pics/chapter3.webp"
+    },
+    {
+      "number": "Chapitre 4",
+      "title": "Voie de l'apprentissage",
+      "image": "images/index/chapters_pics/chapter4.webp"
+    },
+    {
+      "number": "Chapitre 5",
+      "title": "Panser ses blessures",
+      "image": "images/index/chapters_pics/chapter5.webp"
+    }
+  ],
+
+
+  "thankyou_chapter": {
+    "chapter1": "images/chapters/chapter1/FR/thankyou1_fr.webp",
+    "chapter2": "images/chapters/chapter2/FR/thankyou2_fr.webp",
+    "chapter3": "images/chapters/chapter3/FR/thankyou3_fr.webp",
+    "chapter4": "images/chapters/chapter4/FR/thankyou4_fr.webp",
+    "chapter5": "images/chapters/chapter5/FR/thankyou5_fr.webp"
+  },
+
+
+"contact_page": {
+
+  "main": {
+    "contact_title": "Contact"
+  },
+
+  "presentation": {
+    "presentation_title": "Présentation",
+    "presentation_description": "Je suis @Hocha, actuellement étudiant en informatique au Japon.\n\nTitulaire d'un Master 2 en droit social obtenu en France, j'ai exercé en tant que juriste avant de choisir, en mars 2023, de m'installer au Japon pour ouvrir un nouveau chapitre de mon parcours académique et professionnel.\n\nAprès deux années passées en école de langue, je poursuis aujourd’hui mes études dans le domaine de l’IT.\n\nÀ long terme, mon objectif est de pouvoir associer mes compétences juridiques et techniques, notamment dans le domaine de la cybersécurité."
+  },
+
+  "about": {
+    "about_title": "À propos de Ryugaku Challenger 「留学チャレンジャー」",
+    "about_description": "Ce site a été conçu à l'origine dans le cadre d'un projet scolaire.\n\nJ'ai toutefois souhaité en faire un espace d'information accessible aux étudiants étrangers, regroupant les principales difficultés que j'ai moi-même rencontrées, parfois avec un manque d'accompagnement.\n\nL'idée est de proposer une vision claire et structurée des étapes importantes de la vie étudiante au Japon, en présentant les informations de manière synthétique et accessible."
+  },
+
+  "contact": {
+    "contact_info_title": "Me contacter",
+    "contact_info_description": "Pour toute question concernant le site ou pour un contact professionnel, vous pouvez me joindre via les liens ci-dessous.\n\nLes plateformes officielles sont les suivantes :",
+
+    "contact_links": {
+      "email_label": "Mail",
+      "email_url": "mailto:ryugakuchallenger@gmail.com",
+
+      "tiktok_label": "TikTok",
+      "tiktok_url": "https://www.tiktok.com/@ryugakuchallenger",
+
+      "instagram_label": "Instagram",
+      "instagram_url": "https://www.instagram.com/ryugakuchallenger/"
+    },
+
+    "feedback_title": "Avis & retours",
+    "feedback_description": "Si le site vous a été utile, n'hésitez pas à me laisser votre avis.\n\nVos retours comptent réellement : ils pourraient m'encourager à développer de nouveaux chapitres sur la vie au Japon, et peut-être à élargir le projet au-delà du seul cadre étudiant."
+  }
+
+}
+
+,
+"privacy_page": {
+  "privacy_title": "Politique de confidentialité",
+
+  "privacy_introduction": "Cette page explique comment les informations sont traitées sur ce site.\n\nLa protection de votre vie privée est importante, même si aucune donnée personnelle n'est actuellement collectée directement.",
+
+  "privacy_sections": {
+    "data_collection_title": "Données collectées",
+    "data_collection_content": "Ce site ne collecte aucune donnée personnelle directement.\n\nAucun nom, adresse email ou information identifiable n'est demandé.",
+
+    "external_services_title": "Services externes",
+    "external_services_content": "Un formulaire de feedback est proposé via Google Forms.\n\nLes informations que vous choisissez de transmettre via ce formulaire sont traitées conformément à la politique de confidentialité de Google.",
+
+    "cookies_title": "Cookies",
+    "cookies_content": "Ce site peut utiliser des cookies à l'avenir, notamment via Google AdSense pour afficher des publicités.\n\nLes cookies publicitaires ne seront activés qu'après consentement explicite via une bannière dédiée.",
+
+    "data_usage_title": "Utilisation des informations",
+    "data_usage_content": "Aucune donnée personnelle n'est utilisée à des fins commerciales.\n\nLes éventuels services tiers sont utilisés uniquement pour améliorer l'expérience utilisateur.",
+
+    "third_party_title": "Partage des données",
+    "third_party_content": "Aucune donnée personnelle n'est vendue ou partagée avec des tiers.\n\nLes services externes utilisés disposent de leurs propres politiques de confidentialité.",
+
+    "modifications_title": "Modifications",
+    "modifications_content": "Cette politique peut être mise à jour à tout moment.\n\nLa version la plus récente sera toujours disponible sur cette page.",
+
+    "contact_title": "Contact",
+
+    "contact_content": {
+      "description": "Pour toute question concernant cette politique de confidentialité, vous pouvez me contacter directement par email ou via les plateformes ci-dessous.",
+
+      "contact_links": {
+        "email_label": "Mail",
+        "email_url": "mailto:ryugakuchallenger@gmail.com",
+
+        "tiktok_label": "TikTok",
+        "tiktok_url": "https://tiktok.com/",
+
+        "instagram_label": "Instagram",
+        "instagram_url": "https://instagram.com/"
+      }
+    }
+  }
+}
+
+,
+
+
+
+  "chapter1": {
+    "index_name": "Table des matières",
+    "index": [
+      "Les types de logements",
+      "Se loger malin",
+      "Points à vérifier dans les contrats"
+    ],
+    "proscons": ["Avantages et inconvénients"],
+    "pros": ["Avantages"],
+    "cons": ["Inconvénients"],
+
+    "housing_types": [
+      { "img": "images/chapters/chapter1/FR/chapter1_back1_fr.webp",
+        "type": "Sharehouse",
+        "subtitle": "Là où les inconnus deviennent des alliés.\nUn lieu pour apprendre à vivre ensemble, parler, échanger\net ne pas affronter cette nouvelle vie seul.",
+        "description": "Une sharehouse est une maison ou un appartement partagé avec plusieurs colocataires.\nTu disposes de ta propre chambre, avec ta clé personnelle, ce qui te garantit un minimum d'intimité.\nDans de nombreuses sharehouses, le numéro de chambre sert aussi d'identifiant pour ton logement, ce qui simplifie certaines démarches.\nLes espaces communs comme la cuisine, la salle de bain, le salon, et parfois même un espace de travail, sont partagés entre tous les résidents.\nSelon la localisation et le type de sharehouse, tu peux vivre entouré majoritairement de Japonais ou, au contraire, d'autres étrangers installés au Japon.\n\nC'est un environnement particulièrement adapté aux étudiants étrangers, car il permet de créer des liens rapidement, d'éviter l'isolement et de pratiquer le japonais au quotidien.\nLes échanges sont naturels, et il est fréquent que des activités ou des soirées soient organisées entre résidents.",
+        "pros": [
+          "La sociabilité est facilitée, même en dehors du cadre scolaire",
+          "Le japonais s'améliore naturellement au contact des autres",
+          "Le loyer est souvent le plus abordable (selon la zone)",
+          "Le loyer est généralement tout compris",
+          "Certains espaces communs sont bien équipés",
+          "Les contrats sont souvent simples et rapides"
+        ],
+        "cons": [
+          "Peu d'intimité en dehors de la chambre",
+          "Murs parfois fins, bruit possible",
+          "Espaces communs pas toujours disponibles",
+          "Règles parfois strictes (invités, horaires)",
+          "La vie collective demande de s'adapter aux autres"
+        ],
+        "tip": "Il est possible de chercher une sharehouse par soi-même, mais il est fortement recommandé de demander conseil à ton école ou à l'agent qui t'a mis en relation avec elle.\nIls savent souvent où logent déjà les étudiants et peuvent t'éviter de mauvais choix dès le départ."
+      },
+
+      {
+        "type": "Dortoire",
+        "subtitle": "Un cadre sûr pour poser ses premiers pas.\nMoins de liberté, mais plus de stabilité\npour se concentrer sur l'essentiel dès le départ.",
+        "description": "Les dortoirs sont généralement rattachés à une école, une organisation ou un établissement partenaire.\nIls permettent de loger plusieurs étudiants dans un même bâtiment, avec des chambres individuelles ou partagées selon les structures.\nC'est une solution rassurante pour une première installation, notamment pour ceux qui ne souhaitent pas vivre seuls dès leur arrivée.\nL'environnement est souvent plus structuré et encadré qu'en sharehouse, ce qui permet de se concentrer sur ses études sans trop de démarches à gérer.",
+        "pros": [
+          "Vie collective et possibilités de rencontres",
+          "Cadre sécurisé et surveillé",
+          "Dans certains cas, petit-déjeuner et dîner inclus",
+          "Gestion simplifiée des factures et des règles",
+          "Bon choix pour une première année au Japon"
+        ],
+        "cons": [
+          "Liberté limitée (horaires, invités, règles strictes)",
+          "Peu de flexibilité en cas de déménagement",
+          "Certains dortoirs exigent le paiement total à l'avance",
+          "Moins d'interactions avec l'extérieur"
+        ],
+        "tip": "Les écoles ou agents disposent souvent de brochures de présentation des dortoirs disponibles. Pense à demander."
+      },
+
+      {
+        "type": "Famille d'accueil",
+        "subtitle": "Entrer dans une famille, c'est entrer dans le cœur du Japon.\nIci, la langue et la culture se vivent au quotidien,\npas seulement dans les livres.\nA moi d'en faire un avantage.",
+        "description": "Vivre en famille d'accueil, c'est partager le quotidien d'une famille japonaise.\nTu disposes généralement de ta propre chambre, tout en partageant certains espaces et moments de vie avec la famille.\n\nC'est une expérience humaine forte, idéale pour ceux qui souhaitent comprendre la culture japonaise de l'intérieur.\nLes repas sont souvent pris ensemble, ce qui favorise les échanges et permet d'améliorer son japonais de manière très rapide et naturelle.",
+        "pros": [
+          "Immersion culturelle et linguistique totale",
+          "Progression rapide en japonais",
+          "Repas partagés, cadre rassurant",
+          "Environnement familial et stable",
+          "Chambre privée et espace personnel"
+        ],
+        "cons": [
+          "Logement parfois éloigné du centre-ville",
+          "Temps de transport long vers l'école ou les zones animées",
+          "Moins d'indépendance au quotidien",
+          "Adaptation nécessaire aux règles de la famille"
+        ],
+        "tip": "Les écoles ou agents partenaires peuvent généralement introduire des host families. Toujours demander à l'avance."
+      },
+      {
+        "type": "Appartement social",
+        "subtitle": "Entre solitude et communauté, un équilibre à trouver.\nAssez d'espace pour soi,\nassez de liens pour ne pas se perdre.",
+        "description": "Les appartements sociaux représentent un compromis entre l'appartement individuel et la vie collective.\nTu disposes de ton propre logement, tout en ayant accès à des espaces communs pensés pour encourager les échanges.\n\nLes résidents sont souvent des étudiants, de jeunes actifs ou des internationaux, ce qui crée une ambiance communautaire plus ouverte que dans un appartement classique.",
+        "pros": [
+          "Bon équilibre entre intimité et sociabilité",
+          "Espaces privés confortables",
+          "Ambiance communautaire sans trop de contraintes",
+          "Activités organisées dans certaines résidences"
+        ],
+        "cons": [
+          "Loyer plus élevé qu'une sharehouse",
+          "Disponibilité limitée selon les villes",
+          "Peu adapté aux très petits budgets"
+        ]
+      },
+      {
+        "type": "Appartement",
+        "subtitle": "Un territoire à soi, sans compromis.\nLa liberté totale,\navec tout le poids des responsabilités qui l'accompagnent.\nUn pas vers l'autonomie complete.",
+        "description": "Vivre seul en appartement, c'est disposer de son espace de A à Z.\nTu gères tout : le logement, les factures, l'entretien et les démarches administratives.\n\nC'est le choix de l'indépendance totale, souvent envisagé après une première expérience au Japon, lorsque l'on connaît mieux le système et les coûts réels.",
+        "pros": [
+          "Autonomie complète",
+          "Calme et intimité totale",
+          "Liberté d'organisation et d'horaires",
+          "Adapté aux séjours longs"
+        ],
+        "cons": [
+          "Beaucoup d'appartements non meublés",
+          "Achat nécessaire (frigo, machine à laver, mobilier)",
+          "Dépôt initial élevé (garantie, frais divers)",
+          "Difficile de trouver un logement abordable proche de l'école",
+          "Démarches administratives plus complexes"
+        ]
+      }
+    ],
+
+    "smart_housing": {
+      "img": "images/chapters/chapter1/FR/chapter1_back2_fr.webp",
+      "title": "Se loger malin",
+      "description": "Se loger malin, ce n'est pas seulement trouver un logement pas cher.\nC'est éviter les dépenses inutiles qui, mois après mois, peuvent vider ton budget sans que tu t'en rendes compte.\n\n Le transport est souvent un coût caché qui est important de noter dans le choix d'une localisation ou d'un type de logement.",
+      "details": [
+        {
+          "title": "Les lignes de transport à utiliser tous les jours",
+          "content": "Avant de choisir un logement, il est essentiel de vérifier quelles lignes de transport tu utiliseras quotidiennement.\nAu Japon, le système est particulier : il existe les lignes JR, lignes privées, le métro, le bus et les prix peuvent varier fortement.\nEn règle générale, les lignes les moins chères desservent aussi des zones où les loyers sont plus abordables.\nLes lignes JR sont souvent les plus économiques, surtout sur des trajets réguliers.\nFaire une première recherche par ligne de transport, et non par quartier, est une très bonne stratégie."
+        },
+        {
+          "title": "Attention aux changements de lignes",
+          "content": "Tous les changements ne coûtent pas la même chose.\nUn changement effectué sur la même compagnie reste souvent raisonnable.\nEn revanche, combiner plusieurs lignes privées différentes peut faire exploser le coût mensuel du transport.",
+          "tip": "Toujours regarder le logement en même temps que le trajet, pour éviter les mauvaises surprises en fin de mois."
+        },
+        {
+          "title": "Vélo + train : une vraie astuce",
+          "content": "Dans certains cas, utiliser un vélo jusqu'à une grande station (souvent JR) permet de réduire fortement les frais.\nUn logement un peu plus éloigné, mais bien connecté, peut revenir beaucoup moins cher sur l'année."
+        },
+        {
+          "title": "Avantage étudiant (à ne pas oublier)",
+          "content": "En tant qu'étudiant, ton école te fournit une carte étudiante qui permet d'obtenir des réductions importantes sur les abonnements de transport, payables mensuellement ou sur une période définie.",
+          "tip": "Plus tard, si tu travailles au Japon, certaines entreprises remboursent partiellement ou totalement les frais de transport."
+        }
+      ]
+    },
+
+    "contract_points": {
+      "img": "images/chapters/chapter1/FR/chapter1_back3_fr.webp",
+      "title": "Points a faire attention dans le contrat",
+
+      "description": "Que ce soit pour une sharehouse, un dortoir ou un appartement, le premier mois demande souvent beaucoup plus d'argent que prévu. Il est donc essentiel de savoir exactement ce que tu paies et pourquoi.",
+      "details": [
+        {
+          "title": "Les frais du premier mois",
+          "content": "Lors de la signature, plusieurs éléments sont généralement demandés :",
+          "items": [
+            "Le premier mois de loyer",
+            "Les frais de clé et de contrat",
+            "敷金(しききん)・礼金(れいきん): Un ou deux mois payés à l'avance, selon le logement",
+            "Une garantie équivalente à un mois de loyer (parfois plus)"
+          ],
+          "tip": "Si la garantie est plus élevée qu'un mois, demande toujours la raison précise."
+        },
+        {
+          "title": "La durée du contrat",
+          "content": "Il est important de vérifier :",
+          "items": [
+            "La durée minimale du contrat",
+            "Les conditions si tu souhaites déménager avant la fin",
+            "L'existence de frais de résiliation ou de pénalités"
+          ],
+          "warning": "Certains logements semblent abordables, mais deviennent coûteux si tu dois partir plus tôt que prévu."
+        },
+        {
+          "title": "Autres points souvent oubliés (mais importants)",
+          "items": [
+            "Le logement est-il meublé ou non ?",
+            "Les charges sont-elles incluses ou séparées ?",
+            "Y a-t-il des règles strictes (invités, horaires, bruit) ?",
+            "Qui paie les réparations en cas de problème ?"
+          ]
+        }
+      ]
+    }
+  },
+
+  "chapter2": {
+    "index": [
+      "Suivi des papiers à la mairie de secteur",
+      "Création de compte bancaire",
+      "Carte de résident"
+    ],
+    "narrator_intro": { "ja": "サイトの語り手の経験として", "en": "The site narrator shares a personal experience:", "fr": "Le narrateur du site partage son expérience :" },
+    "visa_warning": {
+      "ja": "このビザでは、就職活動を続けながら、条件付きでアルバイトを継続することが可能です。在留期間や更新の可否は、個人の状況によって異なります。",
+      "en": "This visa lets you stay in Japan to look for a job and, under certain conditions, continue part-time work. The granted duration depends on individual circumstances.",
+      "fr": "Ce visa permet de rester au Japon pour chercher un emploi et, sous certaines conditions, de continuer à travailler à temps partiel. La durée accordée dépend de chaque situation."
+    },
+    "renewal_header": {
+      "ja": "在留資格の更新は、いくつかの要素によって判断されます。",
+      "en": "Residence status renewal depends on several factors:",
+      "fr": "Le renouvellement du statut dépend de plusieurs facteurs :"
+    },
+    "status_change_employer_doc": {
+      "ja": "必要書類は、仕事内容に応じて会社が用意します。",
+      "en": "Your employer will provide the necessary documents for the status change, depending on the nature of your work.",
+      "fr": "L'employeur fournit les documents nécessaires à la demande de changement de statut, selon les tâches exercées."
+    },
+    "city_hall_procedures": {
+      "img": "images/chapters/chapter2/FR/chapter2_back1_fr.webp",
+      "move_in_out_title": "Emménagement et déménagement",
+
+      "description": "Lorsque vous déménagez d'une ville à une autre, il est obligatoire d'en informer votre mairie de secteur actuelle.\nCette démarche s'appelle la déclaration de déménagement, 転出届 (tenshutsu-todoke).\nUne fois cette déclaration effectuée, la mairie transmettra les informations nécessaires à la nouvelle mairie de secteur dont vous dépendrez après votre emménagement.\n\nAu cours de votre emménagement, vous disposez d'un délai limité pour vous rendre à votre mairie de secteur.\nCe délai est généralement d'environ deux semaines, mais il est fortement recommandé de vérifier rapidement ce point après votre arrivée.\n\nÀ votre arrivée à la mairie, il suffit d'expliquer à l'accueil que vous venez d'emménager et que vous souhaitez vous inscrire au registre des résidents.\nUn agent vous orientera soit vers un formulaire papier, soit vers un enregistrement des informations sur une tablette.\n\nLa procédure peut être relativement longue et prendre une demi-journée.\nIl est donc conseillé de venir tôt.\n\nL'agent mettra à jour votre carte de résident avec votre nouvelle adresse.\nVous serez ensuite dirigé vers un autre service afin de procéder à l'inscription à l'assurance santé.\nL'assurance santé fonctionne généralement avec des paiements mensuels ou ponctuels, souvent réglables directement en konbini.",
+      "warning": "Un changement est actuellement en cours dans l'administration japonaise.\nL'objectif est de généraliser l'utilisation de la carte My Number comme carte d'assurance santé."
+    },
+    "my_number_card": {
+      "title": "La carte My Number",
+      "description": "La carte My Number est un document essentiel pour de nombreuses démarches administratives.\nElle est notamment indispensable pour travailler à temps partiel, en complément de l'autorisation inscrite sur votre carte de résident.\n\nLors d'une première demande, vous devez vous rendre à l'accueil de la mairie pour en faire la demande.\nPlusieurs documents sont à remplir et une photo est nécessaire.\nContrairement à la carte de résident et à la carte d'assurance, la carte My Number n'est pas remise immédiatement.\nUn délai est nécessaire, et un rendez-vous préalable est généralement requis pour venir la récupérer."
+    },
+    "bank_account": {
+      "img": "images/chapters/chapter2/FR/chapter2_back2_fr.webp",
+
+      "description": "Posséder un compte bancaire japonais peut devenir une nécessité selon la durée de votre séjour.\nDe manière générale, lorsque la durée de votre visa est inférieure à six mois, il est souvent impossible d'ouvrir un compte bancaire.\n\nUn compte bancaire est très utile pour :\n- recevoir le salaire d'un travail à temps partiel\n- recevoir une aide de la mairie de secteur ou une bourse étudiante\n- mettre en place des paiements automatiques pour le logement\n- souscrire à un abonnement téléphonique auprès d'un opérateur japonais\n- éviter les frais élevés liés aux retraits depuis un compte étranger",
+      "where_to_open": "Ouvrir un compte bancaire au Japon est à la fois simple et complexe.\nIl est relativement facile d'ouvrir un compte auprès d'une banque locale japonaise, comme JP Bank.\nCependant, ces banques peuvent poser problème lorsqu'un membre de votre famille souhaite effectuer un virement depuis l'étranger.\n\nPour ce type de situation, il est préférable de se tourner vers des banques à dimension plus internationale, comme MUFG.\nCes établissements facilitent davantage les transferts et la gestion d'argent depuis des comptes étrangers, mais demandent souvent un niveau de japonais plus élevé.\n\nPar le passé, il était possible de se faire accompagner lors de l'ouverture d'un compte.\nCependant, de nombreuses règles ont changé et imposent désormais que la personne effectuant la demande communique seule avec le personnel bancaire.\nCertaines banques, comme JP Bank, restent toutefois plus souples sur ce point."
+    },
+    "residence_card": {
+      "img": "images/chapters/chapter2/FR/chapter2_back3_fr.webp",
+      "title_renewal": "Renouvellement et changement de statut",
+      "title_status_change": "Changement de statut",
+
+      "description": "Le renouvellement du statut dépend de plusieurs facteurs :\n- la politique de votre établissement\n- l'état d'avancement de votre cursus\n- la cohérence de votre parcours académique\n\nDans certaines écoles de langue, il n'est pas possible d'étudier plus de deux ans.\nSi vous disposez d'un visa d'un an et remplissez les conditions requises, un renouvellement d'un an supplémentaire peut être demandé directement auprès de l'immigration.\n\nPour les écoles spécialisées et les universités, la durée accordée dépend souvent de votre historique administratif.\nSi vos démarches précédentes ont toujours été correctes, il est plus probable que l'immigration accorde un visa couvrant l'ensemble du cursus.\n\nLe narrateur du site partage son expérience :\nLors de mes études en école de langue, j'ai d'abord obtenu un visa d'un an alors que mon cursus durait deux ans.\nAprès un renouvellement, puis une modification de statut de six mois, j'ai intégré une école spécialisée.\nUn visa couvrant toute la durée de mon cursus m'a alors été accordé.\n\nSi vous poursuivez vos études dans un autre établissement, l'immigration prendra en compte la cohérence de votre parcours, la clarté de votre objectif et le fait que l'établissement soit reconnu.",
+      "status_change": "En cas de changement de statut, plusieurs options existent.\n\nSi vous trouvez un emploi après l'obtention de votre diplôme, la procédure est généralement simple.\nL'employeur fournit les documents nécessaires à la demande de changement de statut, selon les tâches exercées.\n\nSi vous n'avez pas encore trouvé d'emploi mais souhaitez disposer de plus de temps pour en chercher un, le visa 特定活動 (tokutei katsudō) est une option.\nCe visa est généralement renouvelable et la durée accordée dépend de chaque situation.",
+      "warning": "Il est fortement recommandé de choisir une entreprise ayant l'habitude de recruter des étrangers afin d'éviter un refus administratif."
+    }
+  },
+
+
+
+
+
+
+  "chapter3": {
+    "index": [
+      "Les transports ",
+      "Les règles et attitudes du quotidien",
+      "Les indispensables du smartphone"
+    ],
+    "transportation": {
+      "img": "images/chapters/chapter3/FR/chapter3_back1_fr.webp",
+      "description": "Les transports au Japon sont très développés, fiables et ponctuels.\nCependant, leur fonctionnement peut sembler complexe au début, surtout lorsqu'on arrive de l'étranger.\n\nIl est important de savoir que la principale ligne publique est la ligne JR (Japan Railways).\nDe manière générale, les lignes JR sont aussi parmi les moins chères, notamment pour les trajets réguliers comme le domicile-école.\n\nSelon la ligne que tu utilises au quotidien, il est possible de souscrire à un abonnement de transport.\nCet abonnement permet de réduire considérablement le coût mensuel, surtout si tu empruntes la même ligne tous les jours.\n\nComme mentionné précédemment, ta carte étudiante joue un rôle clé.\nGrâce à elle, tu peux bénéficier de réductions très intéressantes sur les abonnements de transport, ce qui permet de réduire fortement tes dépenses sur le long terme.",
+      "description_register":"Lors de ton inscription à l'école tu devras indiquer :\n- ton adresse de résidence\n- la ligne de transport utilisée\n- la station de départ\n- les éventuels changements de ligne nécessaires",
+      "description_way":"Ces informations permettent de déterminer ton trajet officiel entre ton logement et ton école.\n\nEnsuite, en te rendant au guichet de la compagnie de transport concernée, l'agent :\n- vérifie les informations\n- enregistre ton trajet\n- applique la réduction étudiante correspondant au parcours déclaré",
+      "warnings": [
+        "Les correspondances entre différentes compagnies peuvent augmenter le coût du trajet."
+      ]
+    },
+    "daily_rules": {
+      "img": "images/chapters/chapter3/FR/chapter3_back2_fr.webp",
+      "description": "Il ne s'agit pas de faire la morale, mais d'un principe simple :\nvivre dans un pays, même temporairement, implique d'en comprendre et respecter certaines coutumes.\n\nBeaucoup de ces règles sont universelles, mais au Japon, elles prennent une importance particulière dans la vie quotidienne.\n\nQuelques habitudes essentielles :\n- remercier régulièrement, même pour de petites choses\n- s'excuser avant de demander quelque chose\n- utiliser le hochement de tête comme signe de respect et d'écoute\n\nDans les transports en commun, le silence est très important.\nCela ne signifie pas qu'il est interdit de parler ou de rire, mais il est attendu de :\n- éviter les conversations trop bruyantes\n- ne pas déranger les autres passagers\n\nRespecter ce calme est une marque de considération envers les personnes autour de toi.",
+      "garbage": {
+        "title": "Le tri des déchets",
+        "description": "Au Japon, le tri des déchets est une règle fondamentale.\nLorsque tu emménages, tu reçois généralement un document expliquant :\n- comment trier les déchets\n- quels jours sortir chaque type de poubelle\n\nCe document est souvent fourni par le propriétaire, l'agence ou la mairie de secteur (区役所・kuyakusho).",
+        "warning": "Ces règles sont spécifiques au quartier dans lequel tu habites.\nEn cas de déménagement, même dans la même ville, tu dépends d'une nouvelle mairie de secteur.\nUn nouveau document te sera fourni.\nIl est important de le conserver précieusement."
+    }
+  },
+
+    "smartphone": {
+      "img": "images/chapters/chapter3/FR/chapter3_back3_fr.webp",
+      "smartphone_warning_target": {
+        "ja": "日本の通信会社と契約する選択肢もあります。",
+        "en": "If your visa is long-term, you may consider signing a contract with a Japanese mobile carrier.",
+        "fr": "Si ton visa est plus long, il peut être intéressant de souscrire à un abonnement chez un opérateur japonais."
+      },
+      "phone_contract": {
+        "title": "L'abonnement téléphonique",
+        "description": "Le smartphone est un outil indispensable dans la vie au Japon.\nNavigation, transports, travail, démarches administratives : tout passe par lui.\n\nPlusieurs options s'offrent à toi selon la durée de ton séjour.\n\nPour une courte période, la solution la plus simple reste l'utilisation de cartes SIM ou eSIM commandées en ligne.\nElles sont faciles à activer et ne nécessitent pas de démarches complexes.\n\nSi ton visa est plus long, il peut être intéressant de souscrire à un abonnement chez un opérateur japonais.\n\nEn dehors de cela, il est important de vérifier :\n- la quantité de données mobiles\n- la durée d'engagement\n- la facilité de résiliation",
+      "warning":"la possession d'un compte bancaire japonais est requise."
+      },
+      "useful_apps": {
+        "title": "Applications utiles",
+        "useful_apps_category":{"communication":"Communication","transport":"Transport","jobs":"Emplois","language":"Langue","housing":"Logement","administrative":"Administratif","printing":"Impression","media":"Médias","payment":"Paiement","buy_cheap":"Acheter pas cher","Delivery":"Livraison"},
+        "get":"Obtenir",
+        "communication": [
+          {
+            "category":"Communication",
+            "img":"/images/phone_icons/line.webp",
+            "description":"messagerie, appels, chat, social",
+            "name": "LINE",
+            "url": "https://line.me/"
+          }
+        ],
+        "transport": [
+          {
+            "category":"Transport",
+            "img":"/images/phone_icons/transit_yahoo_co_jp.webp",
+            "description":"trains, horaires, itinéraires, navigation",
+            "name": "Yahoo! Transport",
+            "url": "https://transit.yahoo.co.jp"
+
+          },
+          {
+            "category":"Transport",
+            "img":"/images/phone_icons/google_map.webp",
+            "description":"cartes, gps, navigation, itinéraires",
+            "name": "Google Maps",
+            "url": "https://www.google.com/maps/about/"
+          }
+        ],
+        "jobs": [
+          {
+            "category":"Emplois",
+             "img":"/images/phone_icons/townwork.webp",
+            "description":"emplois, temps-partiel, recrutement, baito",
+            "name": "TownWork",
+            "url": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://townwork.net/&ved=2ahUKEwjOjqies9SSAxX2rlYBHZuEDGkQFnoECCQQAQ&usg=AOvVaw2BYHNiukSsORxKny_Z5rMw"
+          },
+          {
+            "category":"Emplois",
+            "img":"/images/phone_icons/timee.webp",
+            "description":"emplois, court-terme, flexible, missions",
+            "name": "Timee",
+            "url": "https://timee.co.jp"
+          },
+          {
+            "category":"Emplois",
+            "img":"/images/phone_icons/mynavi_ryugakusei.webp",
+            "description":"étudiants, emplois, temps-partiel, visa",
+            "name": "Mynavi Ryugakusei",
+            "url": "https://baito.mynavi.jp/contents/internationalstudent/ja/"
+          }
+        ],
+        "language": [
+          {
+            "category":"Langue",
+            "img":"/images/phone_icons/todaii_japanese.webp",
+            "description":"japonais, actualités, lecture, jlpt, étude",
+            "name": "Todaii Japonais",
+            "url": "https://japanese.todaiinews.com"
+          },
+          {
+            "category":"Langue",
+            "img":"/images/phone_icons/mazii.webp",
+            "description":"dictionnaire, kanji, vocabulaire, traduction, étude",
+            "name": "Mazii Dictionnaire",
+            "url": "https://mazii.net"
+          }
+        ],
+        "housing": [
+          {
+            "category":"Logement",
+            "img":"/images/phone_icons/summo_jp.webp",
+            "description":"appartement, location, immobilier",
+            "name": "SUUMO Logement",
+            "url": "https://suumo.jp/edit/app/"
+          },
+          {
+            "category":"Logement",
+            "img":"/images/phone_icons/agoda.webp",
+            "description":"hôtels, réservation, voyage, offres, hébergement",
+            "name": "Agoda Hôtels",
+            "url": "https://www.agoda.com/ja-jp/appdownload?ds=Stt5DT4i7aCByAVT"
+          }
+        ],
+        "administrative": [
+          {
+            "category":"Administratif",
+            "img":"/images/phone_icons/ki-re-i.webp",
+            "description":"photo-id, visa, documents, cabine",
+            "name": "Ki-Re-Ri Photo Officielle",
+            "url": "https://www.dnpphoto.jp/products/iphone.html"
+          }
+        ],
+        "printing": [
+          {
+            "category":"Impression",
+            "img":"/images/phone_icons/multycopy.webp",
+            "description":"impression, copie, konbini",
+            "name": "MultiCopy Impression",
+            "url": "https://www.printing.ne.jp"
+          },
+          {
+            "category":"Impression",
+            "img":"/images/phone_icons/printsmash.webp",
+            "description":"impression, copie, konbini, sharp",
+            "name": "PrintSmash Impression",
+            "url":"https://www.lawson.co.jp/service/others/multicopy/"
+          }
+        ],
+        "media": [
+          {
+            "category":"Médias",
+            "img":"/images/phone_icons/nhk_radio.webp",
+            "description":"radio, actualités, direct, streaming",
+            "name": "NHK Radio",
+            "url": "https://www.nhk.or.jp/radio/info/app.html"
+          },
+          {
+            "category":"Médias",
+            "img":"/images/phone_icons/nhk_world_japan.webp",
+            "description":"actualités, international, anglais, médias",
+            "name": "NHK Monde Japon",
+            "url": "https://www3.nhk.or.jp/nhkworld/en/app/"
+          }
+        ],
+        "payment": [
+          {
+            "category":"Paiement",
+            "img":"/images/phone_icons/paypay.webp",
+            "description":"sans-contact, qr, portefeuille, paiement",
+            "name": "PayPay",
+            "url": "https://paypay.ne.jp"
+          },
+          {
+            "category":"Paiement",
+            "img":"/images/phone_icons/line_pay.webp",
+            "description":"paiement-mobile, portefeuille, qr, line",
+            "name": "LINE Pay",
+            "url": "https://pay.line.me/portal/global/apps/line"
+          }
+        ],
+        "delivery": [
+          {
+            "category":"Livraison",
+            "img":"/images/phone_icons/yamato.webp",
+            "description":"livraison, colis, suivi, expédition",
+            "name": "Kuroneko Yamato",
+            "url": "https://www.kuronekoyamato.co.jp/ytc/campaign/app2015/lp_001.html"
+          },
+          {
+            "category":"Livraison",
+            "img":"/images/phone_icons/sagawa.webp",
+            "description":"expédition, livraison, suivi, logistique, express",
+            "name": "Sagawa Express",
+            "url": "https://www.sagawa-exp.co.jp/english/customer/"
+          }
+
+        ],
+        "buy_cheap": [
+          {
+            "category":"Bonnes Affaires",
+            "img":"/images/phone_icons/mercari.webp",
+            "description":"occasion, marketplace, revente, offres",
+            "name": "Mercari",
+            "url": "https://jp.mercari.com"
+          },
+          {
+            "category":"Bonnes Affaires",
+            "img":"/images/phone_icons/yahoo_auctions.webp",
+            "description":"enchères, offres, revente, deals",
+            "name": "Yahoo! Enchères",
+            "url": "https://auctions.yahoo.co.jp/topic/mobile/app/promo/"
+          },
+          {
+            "category":"Bonnes Affaires",
+            "img":"/images/phone_icons/rakuten.webp",
+            "description":"shopping, marketplace, ecommerce, offres",
+            "name": "Rakuten Ichiba",
+            "url": "https://www.rakuten.co.jp/"
+          },
+          {
+            "category":"Bonnes Affaires",
+            "img":"/images/phone_icons/second_street.webp",
+            "description":"occasion, vêtements, recyclage, friperie",
+            "name": "Second Street",
+            "url": "https://www.2ndstreet.jp/guide/recruitment#app_area"
+          },
+          {
+            "category":"Bonnes Affaires",
+            "img":"/images/phone_icons/book_off.webp",
+            "description":"livres, occasion, jeux, électronique",
+            "name": "Book Off",
+            "url": "https://www.bookoff.co.jp/members/"
+          },
+          {
+            "category":"Bonnes Affaires",
+            "img":"/images/phone_icons/daiso.webp",
+            "description":"100yen, pas-cher, maison, quotidien",
+            "name": "Daiso",
+            "url": "https://www.daiso-sangyo.co.jp/app"
+          }
+        ]
+      }
+
+
+    }
+  },
+
+
+  "chapter4": {
+
+    "index": [
+      "Vie à l'école",
+      "Travail à temps partiel"
+    ],
+    "exams_warning_target": {
+      "ja": "専門学校や大学では60％以上、または平均点が求められることが多いです。",
+      "en": "Specialized schools and universities often require an overall average or scores above 60%.",
+      "fr": "Dans les écoles spécialisées et les universités, une moyenne générale ou des notes supérieures à 60 % sont souvent exigées."
+    },
+    "parttime_warning_target": {
+      "ja": "違反すると：行政処分、ビザの取消の可能性があります。",
+      "en": "Any excess or undeclared work may lead to administrative penalties or visa revocation.",
+      "fr": "Tout dépassement ou travail non déclaré peut entraîner des sanctions administratives ou le retrait du visa."
+    },
+    "list_titles": {
+      "ja": ["必ず：", "必ず:", "その他のルール：", "その他のルール:", "禁止されている仕事：", "禁止されている仕事:"],
+      "en": ["It is therefore essential to:", "Other common rules include:", "Certain jobs are prohibited, including:"],
+      "fr": ["Il est indispensable de :", "Autres règles courantes :", "Certains emplois sont interdits, notamment :", "Certains emplois sont interdits, notamment:"]
+    },
+    "school_life": {
+      "img": "images/chapters/chapter4/FR/chapter4_back1_fr.webp",
+      "description": "La vie scolaire au Japon repose sur des règles claires, parfois implicites, mais strictement respectées.\nLes comprendre dès le début permet d'éviter de nombreux problèmes, tant sur le plan scolaire qu'administratif.",
+    "teacher_relations": {
+      "title": "Relations avec les professeurs",
+      "description": "Les règles de base relèvent du bon sens, mais au Japon, elles prennent une importance particulière.\nLe respect, la politesse et l'attitude générale sont observés en permanence.\n\nIl est attendu de :\n- saluer les professeurs lorsque vous les croisez\n- leur parler avec politesse et respect\n- adopter une attitude calme et attentive\n\nMême lorsqu'il s'agit d'un professeur que vous ne connaissez pas directement, dire bonjour est une marque de respect.\n\nLes remerciements sont essentiels.\nIls montrent votre sérieux et votre implication.\n\nDans les échanges écrits, via des plateformes comme Microsoft Teams ou par e-mail, les formes japonaises doivent être respectées.\n\nUn message doit toujours contenir :\n- un objet clair\n- le nom du professeur en début de message, par exemple :\n「〇〇先生へ」\n- une formule de politesse telle que :\n「お世話になっております。」\n\nCes expressions sont indispensables à l'école et dans le monde professionnel japonais.\n\nEn fin de message, il est important de conclure par une formule de remerciement polie exprimant votre gratitude."
+    },
+    "class_rules": {
+      "title": "Les règles générales en classe",
+      "description": "Les règles peuvent varier selon les établissements, mais certains principes sont largement partagés.\n\nEn classe, un élève est désigné pour :\n- recenser les absents\n- remettre les documents au professeur\n\nCe même élève est généralement chargé de demander à la classe de se lever en disant 「起立」(kiritsu) lorsque :\n- le professeur commence le cours\n- le professeur termine le cours.\n\nPour les étudiants étrangers, le taux de présence est un élément crucial.\nIl est indispensable de :\n- justifier tous les retards\n- justifier toutes les absences\n\nEn cas de retard prévu, il est recommandé de prévenir le professeur via la plateforme utilisée par l'école.\nEn cas de retard dû aux transports, un certificat de retard appelé 遅延証明書(chien shōmei-sho) peut être récupéré au guichet de la compagnie de transport.\nEn cas de maladie, il est fortement recommandé de consulter un médecin afin d'obtenir un certificat médical, 診断書(Shindan-sho), à remettre à l'école.\n\nAutres règles courantes :\n- téléphones en mode silencieux\n- interdiction d'enregistrer les cours sans autorisation\n- respect du matériel et des locaux\n- participation active et attitude respectueuse"
+    },
+    "exams": {
+      "title": "Les examens",
+      "description": "Valider ses examens est indispensable pour passer dans la classe suivante et obtenir son diplôme.\n\nLa note de validation varie selon les établissements.\nDans certaines écoles de langue, le seuil est fixé à 70 %.\nDans les écoles spécialisées et les universités, une moyenne générale ou des notes supérieures à 60 % sont souvent exigées.\n\nLa validation prend également en compte :\n- le taux de remise des devoirs\n- la présence aux examens\n- le taux de présence global, souvent supérieur à 85 %",
+      "warning":"Dans certaines écoles, la validation de chaque matière est obligatoire.\nL'échec dans une seule matière peut entraîner un redoublement.\nOr, selon les établissements, le redoublement peut ne pas être accepté, car la durée du visa ne prend pas toujours en compte cette possibilité."
+    }
+  },
+    "part_time_work": {
+      "img": "images/chapters/chapter4/FR/chapter4_back2_fr.webp",
+      "description": "Nous partons du principe que l'autorisation de travail a été demandée lors de la demande de visa étudiant.\nCette autorisation est généralement inscrite au dos de la carte de résident.\nLa durée maximale autorisée est de 28 heures par semaine.\nIl est impératif de respecter cette limite.\nTout dépassement ou travail non déclaré peut entraîner des sanctions administratives ou le retrait du visa.\n\nConcernant les transports, certains employeurs prennent en charge une partie ou la totalité des frais.\nCela peut représenter un avantage important.\n\nCertains emplois sont interdits, notamment :\n- les établissements liés aux jeux d'argent\n- les bars de nuit et établissements pour adultes\n- certaines activités nocturnes",
+      "warning":"Au Japon, la semaine commence le dimanche.\nEn cas de cumul de plusieurs emplois, ce point est essentiel."
+
+    }
+  },
+
+
+
+  "chapter5": {
+    "index": [
+      "Se rendre à l'hôpital",
+      "Aller à la pharmacie(薬局・やっきょく)"
+    ],
+    "warning_anchor": {
+      "ja": "処方箋が出される",
+      "en": "if necessary",
+      "fr": "si nécessaire"
+    },
+    "items_title": {
+      "ja": "持っていくもの",
+      "en": "Items to bring",
+      "fr": "Éléments à apporter"
+    },
+    "go_to_hospital": {
+      "img": "images/chapters/chapter5/FR/chapter5_back1_fr.webp",
+      "title": "Se rendre à l'hôpital",
+      "health_system": {
+        "title": "Comprendre le système de santé au Japon",
+        "description": "Le système de santé japonais peut être très différent de celui que vous connaissez.\nIl repose principalement sur des cliniques spécialisées, et non sur un médecin généraliste unique.\n\nEn cas de doute, il est toujours possible de commencer par :\nクリニック・病院 (clinique ou hôpital général)\n\n→ établissement général pouvant orienter vers un spécialiste\n→ souvent appelé 総合病院 (そうごうびょういん) pour les hôpitaux de grande taille"
+      },
+      "medical_departments": {
+  "title": "Choisir le bon établissement selon la douleur",
+  "list": [
+    {
+      "department": "総合病院（そうごうびょういん）",
+      "description": "hôpital général / clinique générale",
+      "concern": "douleurs générales, symptômes multiples, diagnostic incertain"
+    },
+    {
+      "department": "内科（ないか）",
+      "description": "médecine interne",
+      "concern": "fièvre, fatigue, douleurs inexpliquées, maladies générales"
+    },
+    {
+      "department": "脳神経内科（のうしんけいないか）",
+      "description": "neurologie",
+      "concern": "tête, cerveau, migraines, vertiges"
+    },
+    {
+      "department": "眼科（がんか）",
+      "description": "ophtalmologie",
+      "concern": "yeux"
+    },
+    {
+      "department": "耳鼻咽喉科（じびいんこうか）",
+      "description": "ORL",
+      "concern": "oreilles, nez, gorge"
+    },
+    {
+      "department": "歯科（しか）",
+      "description": "dentiste",
+      "concern": "dents, bouche"
+    },
+    {
+      "department": "整形外科（せいけいげか）",
+      "description": "orthopédie",
+      "concern": "cou, épaules, bras, dos, lombaires, jambes, articulations"
+    },
+    {
+      "department": "循環器内科（じゅんかんきないか）",
+      "description": "cardiologie",
+      "concern": "cœur, poitrine, palpitations"
+    },
+    {
+      "department": "呼吸器内科（こきゅうきないか）",
+      "description": "pneumologie",
+      "concern": "poumons, respiration, toux persistante"
+    },
+    {
+      "department": "消化器内科（しょうかきないか）",
+      "description": "gastro-entérologie",
+      "concern": "estomac, intestins, foie, vésicule biliaire"
+    },
+    {
+      "department": "腎臓内科（じんぞうないか）",
+      "description": "néphrologie",
+      "concern": "reins, urine"
+    },
+    {
+      "department": "皮膚科（ひふか）",
+      "description": "dermatologie",
+      "concern": "peau, démangeaisons, éruptions"
+    },
+    {
+      "department": "心療内科（しんりょうないか）",
+      "description": "psychosomatique",
+      "concern": "stress, anxiété, troubles du sommeil"
+    }
+  ]
+}
+,
+      "appointment": {
+        "title": "Rendez-vous ou consultation libre",
+        "description": "Selon l'établissement, certaines cliniques acceptent les consultations sans rendez-vous,\nd'autres exigent une réservation préalable.\n\nIl est très facile de vérifier ces informations via Google Maps ou le site officiel de la clinique.\n\nBeaucoup de cliniques proposent la prise de rendez-vous en ligne,\nparfois via LINE, qui devient alors indispensable."
+      },
+      "first_visit": {
+        "title": "À l'accueil : première consultation",
+        "description": "Lors de votre première visite, vous devrez presque toujours remplir un formulaire comprenant :\n- nom\n- date de naissance\n- taille et poids\n- antécédents médicaux\n- traitements en cours\n\nCela est normal : les cliniques et hôpitaux fonctionnent comme des établissements privés,\net chaque structure gère son propre dossier patient.\n\nMême si le japonais est difficile, les applications de traduction suffisent largement.\n\nAprès l'enregistrement :\n- vous attendez votre tour\n- vous consultez le médecin\n- une ordonnance peut être délivrée si nécessaire\n\nÉléments à apporter :\n\n- 保険証 (ほけんしょう)・carte d'assurance santé\n- マイナンバーカード・carte My Number",
+        "warning": " Le Japon est en train de généraliser l'utilisation de la carte My Number comme carte d'assurance santé.\nSelon la période à laquelle vous consultez ce site,\nil est possible que la carte d'assurance classique disparaisse progressivement."
+    },
+    "vocabulary": {
+  "title": "Vocabulaire essentiel",
+
+  "general_pain_title": "Douleurs générales",
+  "general_pain": [
+    "痛い（いたい）― avoir mal",
+    "強い痛み（つよいいたみ）― douleur forte",
+    "鈍い痛み（にぶいいたみ）― douleur sourde",
+    "腫れている（はれている）― gonflé",
+    "熱（ねつ）― fièvre",
+    "しびれる ― engourdissement"
+  ],
+
+  "body_parts_title": "Parties du corps",
+  "body_parts": [
+    "頭（あたま）― tête",
+    "目（め）― œil",
+    "耳（みみ）― oreille",
+    "喉（のど）― gorge",
+    "胸（むね）― poitrine",
+    "背中（せなか）― dos",
+    "腰（こし）― bas du dos",
+    "お腹（おなか）― ventre",
+    "足（あし）― jambe / pied"
+  ],
+
+  "pain_expressions_title": "Expressions de douleur",
+  "pain_expressions": [
+    "ズキズキする ― douleur lancinante, pulsante",
+    "チクチクする ― douleur piquante",
+    "ヒリヒリする ― sensation de brûlure",
+    "ガンガンする ― douleur très forte",
+    "キリキリする ― douleur aiguë, coupante",
+    "ジンジンする ― douleur persistante",
+    "ピリピリする ― picotement nerveux",
+    "ムズムズする ― sensation étrange, inconfort"
+  ]
+}
+
+    },
+    "pharmacy": {
+      "img": "images/chapters/chapter5/FR/chapter5_back2_fr.webp",
+      "description": "Au Japon, il existe deux types de médicaments :\n- les médicaments légers en vente libre\n- les médicaments sous ordonnance\n\nPour les ordonnances, les pharmacies disposent d’un comptoir spécialisé.\nUn pharmacien vérifie la prescription et prépare les médicaments.",
+      "description_2":" Les prescriptions de longue durée sont limitées.\nIl est généralement impossible d'obtenir plusieurs mois de médicaments à l'avance.\nUne nouvelle consultation est souvent nécessaire,\nmais son coût reste relativement faible grâce à l'assurance.\n\nDans la majorité des cas :\n- la clinique vous oriente vers une pharmacie précise\n- souvent située dans le même bâtiment\n- vous remettez l'ordonnance\n- vous payez et recevez les médicaments immédiatement\n\nLors de la récupération de tes médicaments, un formulaire d'informations médicales peut être demandé pour vérifier les antécédents et ajuster les dosages."
+    }
+  },
+
+  "highlights": {
+    "residence_card": {
+      "ja": ["在留資格の更新", "申請履歴", "修学期間全体", "特定活動", "更新の可否"],
+      "en": ["Residence status renewal", "one-year renewal", "administrative history", "full duration of your program", "特定活動", "renewable", "depends on individual circumstances"],
+      "fr": ["renouvellement du statut", "un an supplémentaire", "historique administratif", "durée totale du cursus", "trouver un emploi", "特定活動", "renouvelable", "la durée dépend de chaque situation"]
+    },
+    "chapter1": {
+      "section1": [
+        "carte étudiante",
+        "réductions importantes",
+        "réduire fortement les frais",
+        "combiner plusieurs lignes privées",
+        "coût mensuel du transport",
+        "lignes JR",
+        "les prix peuvent varier fortement"
+      ],
+      "section2": [
+        "Les charges sont-elles incluses ou séparées ?",
+        "La durée minimale du contrat",
+        "frais de résiliation ou de pénalités",
+        "Une garantie",
+        "Le premier mois de loyer"
+      ]
+    },
+    "chapter3": [
+      "transports au Japon",
+      "ligne JR (Japan Railways)",
+      "moins chères",
+      "trajets réguliers",
+      "abonnement de transport",
+      "réduire considérablement le coût mensuel",
+      "carte étudiante",
+      "réductions très intéressantes",
+      "réduire fortement tes dépenses",
+      "long terme",
+      "trajet officiel",
+      "guichet de la compagnie de transport",
+      "réduction étudiante",
+      "parcours déclaré"
+    ],
+    "chapter3_daily_rules": [
+      "principe simple",
+      "coutumes",
+      "vie quotidienne",
+      "silence",
+      "considération",
+      "quartier",
+      "précieusement"
+    ],
+    "chapter3_smartphone": [
+      "outil indispensable",
+      "durée de ton séjour",
+      "cartes SIM",
+      "eSIM",
+      "visa",
+      "opérateur japonais",
+      "durée d'engagement"
+    ],
+    "chapter4": [
+      "起立",
+      "遅延証明書",
+      "診断書",
+      "futures demandes de visa",
+      "70 %",
+      "60 %",
+      "85 %",
+      "autorisation de travail",
+      "retrait du visa"
+    ],
+    "chapter5": [
+      "cliniques spécialisées",
+      "médecin généraliste",
+      "hôpital général",
+      "spécialiste",
+      "consultations sans rendez-vous",
+      "rendez-vous",
+      "Google Maps",
+      "site officiel",
+      "prise de rendez-vous en ligne",
+      "LINE",
+      "ordonnances",
+      "médicaments légers en vente libre",
+      "médicaments sous ordonnance",
+      "immédiatement",
+      "formulaire d'informations médicales",
+      "carte d'assurance santé"
+    ]
+  }
+}

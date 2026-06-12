@@ -1,0 +1,121 @@
+[
+  {
+    "title": "シェアハウス180",
+    "url": "https://www.sharehouse180.net",
+    "category": "住居",
+    "icon": "sharehouse180-net.webp",
+    "success": true
+  },
+  {
+    "title": "サクラハウス",
+    "url": "https://www.sakura-house.com",
+    "category": "住居",
+    "icon": "sakura-house-com.webp",
+    "success": true
+  },
+  {
+    "title": "レオパレス21",
+    "url": "https://www.leopalace21.com",
+    "category": "住居",
+    "icon": "leopalace21-com.webp",
+    "success": true
+  },
+  {
+    "title": "スーモ",
+    "url": "https://suumo.jp",
+    "category": "住居",
+    "icon": "suumo-jp.webp",
+    "success": false
+  },
+  {
+    "title": "ジャパンガイド",
+    "url": "https://www.japan-guide.com",
+    "category": "住居",
+    "icon": "japan-guide-com.webp",
+    "success": true
+  },
+  {
+    "title": "在フランス日本国大使館",
+    "url": "https://www.fr.emb-japan.go.jp/itpr_fr/visas-demarches.html",
+    "category": "行政手続き",
+    "icon": "fr-emb-japan-go-jp.webp",
+    "success": true
+  },
+  {
+    "title": "出入国在留管理庁",
+    "url": "https://www.moj.go.jp/isa/",
+    "category": "行政手続き",
+    "icon": "moj-go-jp.webp",
+    "success": true
+  },
+  {
+    "title": "在留資格の変更・更新(ISA)",
+    "url": "https://www.moj.go.jp/isa/applications/procedures/index.html",
+    "category": "行政手続き",
+    "icon": "moj-go-jp.webp",
+    "success": true
+  },
+  {
+    "title": "マイナンバーカード総合サイト",
+    "url": "https://www.kojinbango-card.go.jp",
+    "category": "行政手続き",
+    "icon": "kojinbango-card-go-jp.webp",
+    "success": true
+  },
+  {
+    "title": "文部科学省(MEXT)",
+    "url": "https://www.mext.go.jp",
+    "category": "行政手続き",
+    "icon": "mext-go-jp.webp",
+    "success": true
+  },
+  {
+    "title": "日本学生支援機構(JASSO)",
+    "url": "https://www.jasso.go.jp",
+    "category": "行政手続き",
+    "icon": "jasso-go-jp.webp",
+    "success": true
+  },
+  {
+    "title": "JETRO 生活ガイド",
+    "url": "https://www.jetro.go.jp",
+    "category": "行政手続き",
+    "icon": "jetro-go-jp.webp",
+    "success": false
+  },
+  {
+    "title": "外国人在留支援ポータルサイト",
+    "url": "https://www.isa.go.jp/ja/support_portal/index.html",
+    "category": "行政手続き",
+    "icon": "isa-go-jp.webp",
+    "success": true
+  },
+  {
+    "title": "Yahoo!乗換案内",
+    "url": "https://transit.yahoo.co.jp",
+    "category": "交通",
+    "icon": "transit-yahoo-co-jp.webp",
+    "success": true
+  },
+  {
+    "title": "ジョルダン乗換案内",
+    "url": "https://www.jorudan.co.jp",
+    "category": "交通",
+    "icon": "jorudan-co-jp.webp",
+    "success": true
+  },
+  {
+    "title": "NHKワールド",
+    "url": "https://www.nhk.or.jp/lesson/",
+    "category": "日本語学習",
+    "icon": "nhk-or-jp.webp",
+    "success": true
+  },
+  {
+    "title": "厚生労働省(MHLW)",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411.html",
+    "category": "医療",
+    "icon": "mhlw-go-jp.webp",
+    "success": true
+  }
+]

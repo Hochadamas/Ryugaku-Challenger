@@ -1,0 +1,1120 @@
+{
+  "head_content":[
+  {
+    "index": {
+      "title":"Ryugaku Challenger 「留学チャレンジャー」 | 日本留学生向け完全ガイド",
+      "meta_description":"日本留学生向け総合ガイド。住まい探し、行政手続き、学生生活、医療制度まで分かりやすく解説します。"
+    },
+
+    "chapter1": {
+      "title":"Ryugaku Challenger 「留学チャレンジャー」 | 日本留学生の住まい探しガイド",
+      "meta_description":"日本での住まい探し：シェアハウス、学生寮、アパート契約、家賃や交通費の注意点を解説。"
+    },
+
+    "chapter2": {
+      "title":"Ryugaku Challenger 「留学チャレンジャー」 | 留学生の行政手続きガイド",
+      "meta_description":"市役所手続き、在留カード住所変更、健康保険、銀行口座開設など留学生の必須手続きを解説。"
+    },
+
+    "chapter3": {
+      "title":"Ryugaku Challenger 「留学チャレンジャー」 | 日本生活への適応ガイド",
+      "meta_description":"日本生活に慣れるための実践ガイド。文化の違い、日常習慣、コミュニケーションを分かりやすく紹介。"
+    },
+
+    "chapter4": {
+      "title":"Ryugaku Challenger 「留学チャレンジャー」 | 日本での学生生活ガイド",
+      "meta_description":"日本での学生生活：勉強、アルバイト、時間管理、学業との両立について詳しく解説。"
+    },
+
+    "chapter5": {
+      "title":"Ryugaku Challenger 「留学チャレンジャー」 | 日本の医療制度と受診ガイド",
+      "meta_description":"日本の医療制度、クリニック受診方法、処方箋、薬局利用、保険制度を留学生向けに解説。"
+    },
+
+    "contact": {
+  "title": "Ryugaku Challenger 「留学チャレンジャー」 | お問い合わせ",
+  "meta_description": "@Hochaへのお問い合わせや、Ryugaku Challengerの紹介ページです。プロジェクト概要と連絡方法をご案内します。"
+},
+"privacy_page": {
+  "title": "Ryugaku Challenger 「留学チャレンジャー」 | プライバシーポリシー",
+  "meta_description": "プライバシーポリシー : 個人情報の保護、クッキーの使用、Google FormsおよびGoogle AdSenseの利用に関する説明。"
+}
+
+
+
+  }
+]
+,
+  "header_nav": {
+    "home": "ホーム",
+    "chapters": "話",
+    "links": "リンク"
+  },
+
+  "links": {
+    "title": "リンク",
+    "items": [
+      {
+        "title": "シェアハウス180",
+        "url": "https://www.sharehouse180.net",
+        "category": "住居",
+        "icon": "sharehouse180-net.webp"
+      },
+      {
+        "title": "サクラハウス",
+        "url": "https://www.sakura-house.com",
+        "category": "住居",
+        "icon": "sakura-house-com.webp"
+      },
+      {
+        "title": "アーバンテラス",
+        "url": "https://urbanterrace.jp",
+        "category": "住居",
+        "icon": "urbanterrace.webp"
+      },
+      {
+        "title": "レオパレス21",
+        "url": "https://www.leopalace21.com",
+        "category": "住居",
+        "icon": "leopalace21-com.webp"
+      },
+      {
+        "title": "スーモ",
+        "url": "https://suumo.jp",
+        "category": "住居",
+        "icon": "summo-jp.webp"
+      },
+      {
+        "title": "ジャパンガイド",
+        "url": "https://www.japan-guide.com",
+        "category": "住居",
+        "icon": "japan-guide-com.webp"
+      },
+      {
+        "title": "在フランス日本国大使館",
+        "url": "https://www.fr.emb-japan.go.jp/itpr_fr/visas-demarches.html",
+        "category": "行政手続き",
+        "icon": "fr-emb-japan-go-jp.webp"
+      },
+      {
+        "title": "出入国在留管理庁",
+        "url": "https://www.moj.go.jp/isa/",
+        "category": "行政手続き",
+        "icon": "moj-go-jp.webp"
+      },
+      {
+        "title": "在留資格の変更・更新(ISA)",
+        "url": "https://www.moj.go.jp/isa/applications/procedures/index.html",
+        "category": "行政手続き",
+        "icon": "moj-go-jp.webp"
+      },
+      {
+        "title": "マイナンバーカード総合サイト",
+        "url": "https://www.kojinbango-card.go.jp",
+        "category": "行政手続き",
+        "icon": "kojinbango-card-go-jp.webp"
+      },
+      {
+        "title": "文部科学省(MEXT)",
+        "url": "https://www.mext.go.jp",
+        "category": "行政手続き",
+        "icon": "mext-go-jp.webp"
+      },
+      {
+        "title": "日本学生支援機構(JASSO)",
+        "url": "https://www.jasso.go.jp",
+        "category": "行政手続き",
+        "icon": "jasso-go-jp.webp"
+      },
+      {
+        "title": "JETRO 生活ガイド",
+        "url": "https://www.jetro.go.jp",
+        "category": "行政手続き",
+        "icon": "jetro-jp.webp"
+      },
+      {
+        "title": "外国人在留支援ポータルサイト",
+        "url": "https://www.isa.go.jp/ja/support_portal/index.html",
+        "category": "行政手続き",
+        "icon": "isa-go-jp.webp"
+      },
+      {
+        "title": "Yahoo!乗換案内",
+        "url": "https://transit.yahoo.co.jp",
+        "category": "交通",
+        "icon": "transit-yahoo-co-jp.webp"
+      },
+      {
+        "title": "ジョルダン乗換案内",
+        "url": "https://www.jorudan.co.jp",
+        "category": "交通",
+        "icon": "jorudan-co-jp.webp"
+      },
+      {
+        "title": "NHKワールド",
+        "url": "https://www.nhk.or.jp/lesson/",
+        "category": "日本語学習",
+        "icon": "nhk-or-jp.webp"
+      },
+      {
+        "title": "厚生労働省(MHLW)",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411.html",
+        "category": "医療",
+        "icon": "mhlw-go-jp.webp"
+      }
+    ]
+  },
+  "footer": {
+    "info_title": "情報",
+    "contact": "連絡先",
+    "privacy_policy": "プライバシーポリシー",
+    "copyright": "© 留学チャレンジャー."
+  },
+  "ui": {
+    "language_labels": { "ja": "JA", "en": "EN", "fr": "FR" },
+    "language_flags": {
+      "ja": "https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/1x1/jp.svg",
+      "en": "https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/1x1/us.svg",
+      "fr": "https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/1x1/fr.svg"
+    },
+    "cookie_aria_label": { "ja": "クッキー同意", "en": "Cookie Consent", "fr": "Consentement cookies" },
+    "cookie_accept_label": { "ja": "同意する", "en": "Accept", "fr": "Accepter" }
+  },
+
+"chapter_prev": ["前の話へ"],
+"chapter_next": ["次の話へ"],
+"feedback": [
+                {
+                  "Feedback": "レビューを書く ⭐",
+                  "feedback_link": "https://docs.google.com/forms/d/e/1FAIpQLSf9itUSup99626Jo6ytCrYVhIN2a5q8MljTsJw_Bmm9EGWLuA/viewform?usp=publish-editor"
+                }
+    ],
+
+
+  "index": {
+    "title": "Ryugaku Challenger 「留学チャレンジャー」",
+    "site_description": "留学チャレンジャーは、日本で留学を希望する学生向けの総合ガイドです。手続きや準備から日常生活まで、留学生活を理解し、成功させるための情報を段階的に提供します。",
+    "hero_title": "日本での生活 第1巻 : 始まり",
+    "presentation_title": "留学チャレンジャー、ようこそ!日本での生活ガイド",
+    "presentation": "日本での生活を、もっと安心で、もっと楽しく。",
+    "description": "このサイトは、日本で生活する留学生のためのガイドです。\n日本での生活は、楽しいことも多いですが、分からないことや不安もあります。\nこのサイトでは、日本での生活で気をつけるポイントや大切な情報を、やさしく分かりやすく紹介します。\nここから、日本での生活という冒険を一緒に始めましょう。",
+    "visitor_count": {
+      "label": "来訪者数",
+      "api": "https://api.countapi.xyz/hit/ryugakuchallenger.com/visitors"
+    }
+  },
+  "intro": {
+    "title": "まえがき",
+    "prologue": "これは、あなたの物語かもしれない。\nそして、私たちの物語でもある。\n\n私たち、あなた、彼ら。\nそれぞれが、未知の地での生活と向き合いながら、日々を生きている。\n\nこの人生は、私たち自身が選んだ。\nならば最後まで向き合い、\nすべてを受け止めて、前へ進むだけだ。"
+  },
+
+  "chapters": [
+    {
+      "number": "第1話",
+      "title": "住まいを見つけろ!",
+      "image": "images/index/chapters_pics/chapter1.webp"
+    },
+    {
+      "number": "第2話",
+      "title": "最初の関門",
+      "image": "images/index/chapters_pics/chapter2.webp"
+    },
+    {
+      "number": "第3話",
+      "title": "慣れるまでの時間",
+      "image": "images/index/chapters_pics/chapter3.webp"
+    },
+    {
+      "number": "第4話",
+      "title": "学びの道を進め!",
+      "image": "images/index/chapters_pics/chapter4.webp"
+    },
+    {
+      "number": "第5話",
+      "title": "傷を癒やせ!",
+      "image": "images/index/chapters_pics/chapter5.webp"
+    }
+  ],
+
+
+"thankyou_chapter": {
+    "chapter1": "images/chapters/chapter1/JA/thankyou1_ja.webp",
+    "chapter2": "images/chapters/chapter2/JA/thankyou2_ja.webp",
+    "chapter3": "images/chapters/chapter3/JA/thankyou3_ja.webp",
+    "chapter4": "images/chapters/chapter4/JA/thankyou4_ja.webp",
+    "chapter5": "images/chapters/chapter5/JA/thankyou5_ja.webp"
+  },
+
+
+
+
+"contact_page": {
+
+  "main": {
+    "contact_title": "お問い合わせ"
+  },
+
+  "presentation": {
+    "presentation_title": "自己紹介",
+    "presentation_description": "私は @Hocha と申します。現在、日本でITを専攻している学生です。\n\nフランスで労働法の修士号 (Master 2)を取得し、法務として勤務した後、2023年3月に日本へ渡り、新たな学びとキャリアの道を歩み始めました。\n\n2年間日本語学校で学んだのち、現在はIT分野で専門的な知識を深めています。\n\n将来的には、法律の知識と技術分野、とくにサイバーセキュリティを結びつけることを目標としています。"
+  },
+
+  "about": {
+    "about_title": "Ryugaku Challenger 「留学チャレンジャー」について",
+    "about_description": "本サイトは、もともと学校の課題として制作したものです。\n\nしかし、それだけにとどまらず、留学生にとって実用的な情報サイトにしたいと考えました。\n\n私自身が経験した困難や、十分なサポートが得られなかった場面をもとに、留学生が直面しやすいポイントをまとめています。\n\n日本での学生生活における重要な段階を、分かりやすく整理します。"
+  },
+
+  "contact": {
+    "contact_info_title": "ご連絡先",
+    "contact_info_description": "サイトに関するご質問やお仕事に関するお問い合わせは、以下のリンクよりご連絡ください。\n\n公式アカウントは下記の通りです。",
+
+    "contact_links": {
+      "email_label": "Mail",
+      "email_url": "mailto:ryugakuchallenger@gmail.com",
+
+      "tiktok_label": "TikTok",
+      "tiktok_url": "https://www.tiktok.com/@ryugakuchallenger",
+
+      "instagram_label": "Instagram",
+      "instagram_url": "https://www.instagram.com/ryugakuchallenger/"
+    },
+
+    "feedback_title": "ご意見・ご感想",
+    "feedback_description": "本サイトが少しでもお役に立てた場合は、ぜひご感想をお寄せください。\n\n皆さまの声は大きな励みとなり、日本での生活について、学生の枠を超えた新しいテーマにも取り組むきっかけになるかもしれません。"
+  }
+
+}
+
+
+
+,
+
+
+"privacy_page": {
+  "privacy_title": "プライバシーポリシー",
+
+  "privacy_introduction": "このページでは、本サイトにおける情報の取り扱いについて説明します。\n\n現在、個人情報を直接収集していませんが、プライバシーの保護を大切にしています。",
+
+  "privacy_sections": {
+    "data_collection_title": "データの収集",
+    "data_collection_content": "本サイトでは、個人情報を直接収集していません。\n\n名前やメールアドレスなどの個人を特定できる情報は求めていません。",
+
+    "external_services_title": "外部サービス",
+    "external_services_content": "フィードバック用のフォームはGoogle Formsを利用しています。\n\nフォームを通じて送信された情報は、Googleのプライバシーポリシーに基づいて処理されます。",
+
+    "cookies_title": "クッキーについて",
+    "cookies_content": "今後、Google AdSenseなどを利用して広告を表示する場合があります。\n\n広告用クッキーは、専用のバナーで同意を得た場合のみ有効になります。",
+
+    "data_usage_title": "情報の利用目的",
+    "data_usage_content": "個人情報を商業目的で利用することはありません。\n\n外部サービスは、ユーザー体験の向上のためにのみ使用されます。",
+
+    "third_party_title": "第三者への提供",
+    "third_party_content": "個人情報を第三者に販売・共有することはありません。\n\n外部サービスには、それぞれのプライバシーポリシーがあります。",
+
+    "modifications_title": "ポリシーの変更",
+    "modifications_content": "本ポリシーは、必要に応じて更新される場合があります。\n\n最新の内容は常にこのページに掲載されます。",
+
+    "contact_title": "お問い合わせ",
+
+    "contact_content": {
+      "description": "本プライバシーポリシーに関するご質問は、メールまたは以下のプラットフォームよりお問い合わせください。",
+
+      "contact_links": {
+        "email_label": "メール",
+        "email_url": "mailto:ryugakuchallenger@gmail.com",
+
+        "tiktok_label": "TikTok",
+        "tiktok_url": "https://tiktok.com/",
+
+        "instagram_label": "Instagram",
+        "instagram_url": "https://instagram.com/"
+      }
+    }
+  }
+}
+
+,
+
+
+
+
+
+  "chapter1": {
+    "index_name": "目次",
+    "index": [
+      "住まいの種類",
+      "賢く住まいを選ぶ",
+      "契約時に確認すべきポイント"
+    ],
+    "proscons": ["メリット・デメリット"],
+    "pros": ["メリット"],
+    "cons": ["デメリット"],
+    "housing_types": [
+
+      {
+        "img": "images/chapters/chapter1/JA/chapter1_back1_ja.webp",
+        "type": "シェアハウス",
+        "subtitle": "見知らぬ他人が、仲間になっていく場所。\n共に暮らし、語り合い、支え合いながら、\nこの新しい人生を一人で背負わずに進んでいく。",
+        "description": "シェアハウスとは、複数の住人と一緒に暮らす一軒家やアパートのことです。\n基本的に自分専用の個室があり、自分の鍵を持つことができます。\n多くのシェアハウスでは、部屋番号がそのまま住居の識別番号として使われることもあり、手続きが比較的シンプルです。\n\nキッチン、浴室、リビング、場合によってはワークスペースなどの共用スペースは、住人全員で使用します。\n立地や物件によって、日本人が多いシェアハウスもあれば、外国人が多いシェアハウスもあります。\n\n人と自然に交流できる環境のため、留学生にとって非常に適した住まいです。\n孤独を感じにくく、日本語を日常的に使いながら生活することができます。\n住人同士でイベントやパーティーが行われることも珍しくありません。",
+        "pros": [
+          "学校外でも人とつながりやすい",
+          "日常生活の中で日本語が自然に上達する",
+          "家賃が比較的安い場合が多い(地域による)",
+          "光熱費・インターネット込みの家賃が多い",
+          "共用スペースが充実している物件もある",
+          "契約手続きが簡単で早い"
+        ],
+        "cons": [
+          "個室以外ではプライバシーが少ない",
+          "壁が薄く、生活音が聞こえる場合がある",
+          "共用スペースを自由に使えないことがある",
+          "ルールが厳しい物件もある",
+          "集団生活に慣れる必要がある"
+        ],
+        "tip": "自分で探すことも可能ですが、学校や紹介エージェントに相談することを強くおすすめします。\nすでに多くの学生が住んでいる物件を紹介してもらえることがあり、失敗を防ぐことができます。"
+      },
+      {
+        "type": "学生寮",
+        "subtitle": "最初の一歩を、安心できる環境で踏み出す。\n自由は少ないが、その分、安定がある。\n大切なことに集中するための選択肢だ。",
+        "description": "学生寮は、学校や関連団体が運営・提携していることが多い住居です。\n同じ建物内に複数の学生が住み、個室または相部屋になる場合があります。\n\n初めて日本で生活する人にとって、不安を減らせる安心感のある選択です。\nシェアハウスよりも規則が整っており、管理が行き届いていることが多く、\n生活よりも勉強に集中しやすい環境です。",
+        "pros": [
+          "集団生活による出会いがある",
+          "セキュリティがしっかりしている",
+          "朝食・夕食が付く寮もある",
+          "料金やルールが分かりやすい",
+          "日本での最初の一年に向いている"
+        ],
+        "cons": [
+          "外出・来客などの自由が制限される",
+          "途中退去が難しい場合がある",
+          "滞在費を一括で支払う必要がある寮もある",
+          "外部との交流が少なくなりがち"
+        ],
+        "tip": "学校やエージェントが寮のパンフレットを持っていることが多いので、必ず確認しましょう。"
+      },
+      {
+        "type": "ホストファミリー",
+        "subtitle": "家族に入るということは、\n日本の心の中に足を踏み入れるということだ。\nそれをどう活かすかは、自分次第。",
+        "description": "ホストファミリーは、日本の家庭で生活するスタイルです。\n多くの場合、自分専用の部屋があり、生活の一部を家族と共有します。\n\n日本の文化や価値観を、日常生活を通して深く理解できる貴重な経験です。\n食事を一緒に取ることが多く、日本語を使う機会も自然に増え、上達が早くなります。",
+        "pros": [
+          "文化・言語の完全な没入環境",
+          "日本語の上達が非常に早い",
+          "食事付きで生活が安定する",
+          "家庭的で安心感がある",
+          "個室とプライベート空間がある"
+        ],
+        "cons": [
+          "住宅地にあり、中心部から遠いことがある",
+          "通学や外出に時間がかかる場合がある",
+          "生活の自由度が低い",
+          "家庭のルールに適応する必要がある"
+        ],
+        "tip": "多くの場合、学校やエージェントが紹介してくれます。事前に相談しましょう。"
+      },
+      {
+        "type": "ソーシャルアパートメント",
+        "subtitle": "一人の時間も、仲間との時間も。\nその両方を求める者のための選択肢。",
+        "description": "ソーシャルアパートメントは、一人暮らしと共同生活の中間にあたる住居です。\n自分専用の部屋を持ちながら、交流を目的とした共用スペースも利用できます。\n\n住人は留学生や若い社会人、外国人が多く、\n一般的なアパートよりも開放的な雰囲気があります。",
+        "pros": [
+          "プライバシーと交流のバランスが良い",
+          "個室が快適",
+          "コミュニティの雰囲気がある",
+          "イベントが行われることもある"
+        ],
+        "cons": [
+          "シェアハウスより家賃が高い",
+          "都市によっては物件数が少ない",
+          "予算が少ない人には不向き"
+        ]
+      },
+      {
+        "type": "アパート(一人暮らし)",
+        "subtitle": "誰にも邪魔されない、自分だけの場所。\n完全な自由の先にあるのは、\nすべてを背負う覚悟だ。",
+        "description": "アパートでの一人暮らしは、生活のすべてを自分で管理することになります。\n家賃、光熱費、掃除、手続きなど、すべて自己責任です。\n\n日本での生活に慣れ、制度や費用を理解した人に向いた選択です。",
+        "pros": [
+          "完全な自立",
+          "静かで落ち着いた環境",
+          "生活リズムを自由に決められる",
+          "長期滞在に向いている"
+        ],
+        "cons": [
+          "家具・家電なしの物件が多い",
+          "冷蔵庫や洗濯機などを自分で用意する必要がある",
+          "初期費用が高い",
+          "学校近くで安い物件を見つけにくい",
+          "契約手続きが複雑"
+        ]
+      }
+    ],
+
+
+    "smart_housing": {
+      "img": "images/chapters/chapter1/JA/chapter1_back2_ja.webp",
+      "title": "賢く住まいを選ぶ",
+      "description": "賢く住まいを選ぶというのは、家賃が安い物件を探すことだけではありません。\n気づかないうちに、毎月少しずつ予算を減らしてしまう無駄な出費を防ぐことが大切です。",
+      "tip": "実際には、家賃よりも交通手段や立地、利用する路線のほうが重要になることも多いです。",
+      "details": [
+        {
+          "title": "毎日使う交通路線を確認する",
+          "content": "住まいを決める前に、毎日使う交通路線を必ず確認しましょう。\n日本の「主な」交通システムには、JR線や私鉄、地下鉄、バスなどがあり、料金には大きな差があります。\n地域によりますが、一般的に、運賃が安い路線は、家賃が比較的安いエリアにつながっていることが多いです。\nJR線は、特に定期的に利用する場合、最も経済的な選択になることが多いです。\nエリアから探すのではなく、路線から探すのはとても効果的な方法です。"
+        },
+        {
+          "title": "乗り換えには注意する",
+          "content": "すべての乗り換えが同じ料金になるわけではありません。\n同じ会社の路線内での乗り換えは、比較的安く済むことが多いです。\n一方で、複数の私鉄を組み合わせると、毎月の交通費が大きくなる可能性があります。",
+          "tip": "重要なポイントとして、住まいを見るときは、 必ず通学・通勤ルートも一緒に確認しましょう。"
+        },
+        {
+          "title": "自転車＋電車という選択",
+          "content": "場合によっては、自転車で大きな駅(多くはJR)まで移動することで、交通費を大きく抑えられます。\n少し離れた場所でも、アクセスが良ければ、年間で見るとかなり安くなることがあります。"
+        },
+        {
+          "title": "学生割引を忘れない",
+          "content": "学生の場合、学校から発行される学生証を使って、定期券の割引を受けることができます。\n定期券は、月単位や一定期間ごとに購入することが可能です。",
+          "tip": "将来、日本で働くようになった場合、会社が交通費を一部または全額負担してくれることもあります。"
+        }
+      ]
+    },
+    "contract_points": {
+      "img": "images/chapters/chapter1/JA/chapter1_back3_ja.webp",
+      "title": "契約で注意すべきポイント",
+      "description": "シェアハウス、学生寮、アパートのどれであっても、最初の月は想像以上にお金がかかることが多いです。\nそのため、何にいくら支払っているのかを正確に理解することが重要です。",
+      "details": [
+        {
+          "title": "初月にかかる費用",
+          "content": "契約時には、次のような費用を求められることが一般的です。",
+          "items": [
+            "最初の1か月分の家賃",
+            "鍵代や契約手数料",
+            "敷金(しききん)・礼金(れいきん): 物件によっては1〜2か月分の前払い家賃",
+            "家賃1か月分相当の保証金(それ以上の場合もある）"
+          ],
+          "tip": "保証金が1か月分より高い場合は、その理由を必ず確認しましょう。"
+        },
+        {
+          "title": "契約期間",
+          "content": "次の点を必ず確認してください。",
+          "items": [
+            "最低契約期間",
+            "契約途中で引っ越す場合の条件",
+            "解約手数料や違約金の有無"
+          ],
+          "warning": "一見安く見える物件でも、早く退去すると高くつく場合があります。"
+        },
+        {
+          "title": "よく忘れられるが重要なポイント",
+          "items": [
+            "家具・家電付きの物件かどうか",
+            "光熱費は家賃に含まれているか別か",
+            "来客や騒音に関するルールがあるか",
+            "故障やトラブル時の修理費は誰が負担するか"
+          ]
+        }
+      ]
+    }
+  },
+
+  "chapter2": {
+    "index": [
+      "市役所での手続き",
+      "銀行口座の作成",
+      "在留カード"
+    ],
+    "narrator_intro": { "ja": "サイトの語り手の経験として", "en": "The site narrator shares a personal experience:", "fr": "Le narrateur du site partage son expérience :" },
+    "visa_warning": {
+      "ja": "このビザでは、就職活動を続けながら、条件付きでアルバイトを継続することが可能です。",
+      "en": "This visa lets you stay in Japan to look for a job and, under certain conditions, continue part-time work. The granted duration depends on individual circumstances.",
+      "fr": "Ce visa permet de rester au Japon pour chercher un emploi et, sous certaines conditions, de continuer à travailler à temps partiel. La durée accordée dépend de chaque situation."
+    },
+    "renewal_header": {
+      "ja": "在留資格の更新は、いくつかの要素によって判断されます。",
+      "en": "Residence status renewal depends on several factors:",
+      "fr": "Le renouvellement du statut dépend de plusieurs facteurs :"
+    },
+    "status_change_employer_doc": {
+      "ja": "必要書類は、仕事内容に応じて会社が用意します。",
+      "en": "Your employer will provide the necessary documents for the status change, depending on the nature of your work.",
+      "fr": "L'employeur fournit les documents nécessaires à la demande de changement de statut, selon les tâches exercées."
+    },
+    "city_hall_procedures": {
+      "img": "images/chapters/chapter2/JA/chapter2_back1_ja.webp",
+      "move_in_out_title": "転入・転出の手続き",
+      "description": "別の市へ引っ越す場合、現在住んでいる市役所に必ず連絡する必要があります。\nこの手続きは転出届(てんしゅつとどけ）と呼ばれます。\n転出届を提出すると、情報は新しく住む市区町村に引き継がれます。\n\n日本での引っ越しの場合、市役所での手続きには期限があります。\n一般的には引っ越し後2週間以内ですが、早めに確認することをおすすめします。\n\n市役所では、受付で「引っ越してきたので住民登録をしたい」と伝えれば問題ありません。\n担当者が、紙の書類またはタブレットでの入力を案内してくれます。\n\n手続きには時間がかかることがあり、半日ほど必要な場合もあります。\nできるだけ早い時間に行くと安心です。\n\n在留カードには新しい住所が記載されます。\nその後、健康保険の手続きに進みます。\n健康保険料は、月ごと、または一括で支払うことが多く、\nコンビニで支払える場合もあります。",
+      "warning": "現在、日本ではマイナンバーカードを健康保険証として利用する制度が進められています。"
+    },
+    "my_number_card": {
+      "title": "マイナンバーカード",
+      "description": "マイナンバーカードは、さまざまな行政手続きで必要になる重要なカードです。\nアルバイトをする場合も、在留カードに記載された許可に加えて必要になります。\n\n初めて申請する場合は、市役所の窓口で手続きを行います。\n書類の記入や写真の提出が必要です。\n在留カードや健康保険証とは違い、その場で受け取ることはできません。\n後日、予約をして受け取りに行く必要があります。"
+    },
+    "bank_account": {
+      "img": "images/chapters/chapter2/JA/chapter2_back2_ja.webp",
+
+      "description": "日本での滞在期間によっては、銀行口座が必要になることがあります。\n一般的に、在留期間が6か月未満の場合、口座開設は難しいことが多いです。\n\n銀行口座は次のような場面で役立ちます。\n- アルバイトの給料を受け取る\n- 市役所からの支援金や奨学金の受け取り\n- 家賃の自動引き落とし\n- 日本の携帯電話会社との契約\n- 海外口座からの引き出し手数料を減らす",
+      "where_to_open": "日本の銀行口座開設は、簡単な面と難しい面の両方があります。\nゆうちょ銀行などの国内向け銀行は、比較的開設しやすいです。\nただし、海外からの送金が難しい場合があります。\n\n海外送金を考える場合は、MUFGなどの国際対応に強い銀行がおすすめです。\nただし、これらの銀行では、ある程度の日本語力が求められることがあります。\n\n以前は、通訳や付き添いと一緒に手続きができましたが、\n現在は本人が一人で説明を受ける必要がある場合が増えています。\nその点では、ゆうちょ銀行の方が柔軟な場合もあります。"
+    },
+    "residence_card": {
+      "img": "images/chapters/chapter2/JA/chapter2_back3_ja.webp",
+      "title_renewal": "在留資格の更新および変更",
+      "title_status_change": "在留資格の変更",
+
+
+      "description": "在留資格の更新は、いくつかの要素によって判断されます。\n- 学校の方針\n- 学業の進み具合\n- これまでの経歴の一貫性\n\n語学学校の場合、2年以上在籍できない学校もあります。\n1年のビザを持っていて条件を満たしていれば、\n日本国内で1年の更新申請が可能です。\n\n専門学校や大学では、これまでの申請履歴が重要になります。\n問題がなければ、修学期間全体をカバーする在留期間が\n認められる可能性が高くなります。\n\nサイトの語り手の経験として、\n語学学校では最初に1年のビザが発行され、\n更新や短期の変更を経て、\n専門学校入学時には修業年限分のビザが許可されました。\n\n進学先を変更する場合は、\n学習の一貫性、目的の明確さ、\n学校が正式な教育機関であるかが重視されます。",
+      "status_change": "在留資格の変更にはいくつかの選択肢があります。\n\n卒業後すぐに就職が決まった場合、\n手続きは比較的スムーズです。\n必要書類は、仕事内容に応じて会社が用意します。\n\nまだ就職先が決まっていない場合でも、\n特定活動(とくていかつどう)ビザを利用できます。\n在留期間や更新の可否は、個人の状況によって異なります。",
+      "warning":"注意点として、\n外国人雇用の経験がある会社を選ぶことが重要です。\n経験のない企業では、申請が却下される可能性があります。"
+    }
+  },
+
+
+
+
+
+
+"chapter3": {
+    "subtitle": "最初の試練",
+    "index": [
+      "日本での移動方法",
+      "日常生活で気をつけること",
+      "スマートフォンの使い方"
+    ],
+    "transportation": {
+      "img": "images/chapters/chapter3/JA/chapter3_back1_ja.webp",
+      "description": "日本の交通機関はとても発達しており、正確で時間通りに運行されています。\nしかし、外国から来た人にとっては、最初は少し複雑に感じることもあります。\n\n日本で代表的な公共交通機関の一つがJR(Japan Railways)です。\n一般的に、JRの路線は料金が比較的安く、\n自宅と学校のような毎日の移動に向いています。\n\n毎日同じ路線を使う場合、定期券を利用することができます。\n定期券を使うことで、月々の交通費を大きく減らすことが可能です。\n前に説明した通り、学生証はとても重要です。\n学生であれば、定期券に学生割引が適用され、\n長期的に見ると大きな節約につながります。",
+
+      "description_register": "学校に登録する際、次の情報を提出します。\n- 自分の住所\n- 利用する交通機関の路線\n- 出発駅\n- 必要な乗り換え駅",
+
+      "description_way": "これらの情報は、自宅から学校までの正式な通学ルートを決めるために使われます。\n\nその後、利用する交通会社の窓口に行くと、係員が\n- 情報を確認し\n- 通学ルートを登録し\n- 申請したルートに対して学生割引を適用します",
+
+      "warnings": [
+        "異なる会社の路線を乗り換えると、料金が高くなる場合があります。"
+
+      ]
+}
+,
+    "daily_rules": {
+      "img": "images/chapters/chapter3/JA/chapter3_back2_ja.webp",
+
+      "description": "当たり前のことだけど、基本はシンプルです。\n短期間であっても、ある国に住む以上、その国の文化や習慣を理解し、尊重することが大切です。\n\n多くのマナーは世界共通ですが、日本では日常生活の中で特に重視されています。\n\n基本的な習慣の例：\n- 小さなことでも感謝を伝える\n- 何かを頼む前に「すみません」と言う\n- うなずきは、相手への敬意や理解を示す行動\n\n交通機関では、静けさがとても重要です。\n話したり笑ったりすることは禁止されていませんが、次のことが求められます：\n- 大きな声で話さない\n- 周囲の人の迷惑にならないようにする\n\nこの静けさを守ることは、周囲への思いやりの表れです。",
+      "garbage": {
+        "title": "ゴミの分別",
+        "description": "日本では、ゴミの分別はとても重要なルールです。\n引っ越しをすると、通常は次の内容が書かれた書類を受け取ります：\n- ゴミの分け方\n- ゴミを出す曜日\n\nこの書類は、家主、不動産会社、または区役所（くやくしょ）から配られます。",
+        "warning": "ゴミの分別ルールは、住んでいる地域ごとに異なります。\n同じ市内で引っ越した場合でも、新しい区役所の管轄になります。\n新しい案内書が配られます。\nこの書類は必ず大切に保管してください。"
+      }
+
+    },
+    "smartphone": {
+      "img": "images/chapters/chapter3/JA/chapter3_back3_ja.webp",
+      "smartphone_warning_target": {
+        "ja": "日本の通信会社と契約する選択肢もあります。",
+        "en": "If your visa is long-term, you may consider signing a contract with a Japanese mobile carrier.",
+        "fr": "Si ton visa est plus long, il peut être intéressant de souscrire à un abonnement chez un opérateur japonais."
+      },
+      "phone_contract": {
+        "title": "スマートフォンの契約",
+        "description": "スマートフォンは、日本で生活する上で欠かせない存在です。\n地図、交通、仕事、行政手続きなど、\nほとんどの行動がスマートフォンを通して行われます。\n滞在期間によって、選ぶ契約は変わります。\n\n短期間の滞在であれば、\nオンラインで注文できるSIMカードやeSIMが最も簡単です。\n設定も簡単で、複雑な手続きは必要ありません。\n\nビザの期間が長い場合、\n日本の通信会社と契約する選択肢もあります。\n\nそれ以外にも、必ず確認しましょう：\n- データ通信量\n- 契約期間\n- 解約のしやすさ",
+        "warning": "日本の銀行口座を持つことが必要です。"
+      },
+      "useful_apps": {
+        "title": "便利なアプリ",
+        "useful_apps_category":{"communication":"コミュニケーション","transport":"交通","jobs":"求人","language":"語学","housing":"住まい","administrative":"行政","printing":"印刷","media":"メディア","payment":"支払い","buy_cheap":"安価な買い物","Delivery":"配達"},
+        "get": "入手する",
+        "communication": [
+          {
+            "category":"コミュニケーション",
+            "img":"/images/phone_icons/line.webp",
+            "description":"メッセージ, 通話, チャット, SNS",
+            "name": "LINE",
+            "url": "https://line.me/"
+          }
+        ],
+        "transport": [
+          {
+            "category":"交通",
+            "img":"/images/phone_icons/transit_yahoo_co_jp.webp",
+            "description":"電車, 時刻表, 乗換案内, ナビ",
+            "name": "Yahoo!乗換案内",
+            "url": "https://transit.yahoo.co.jp"
+
+          },
+          {
+            "category":"交通",
+            "img":"/images/phone_icons/google_map.webp",
+            "description":"地図, GPS, ナビ, ルート",
+            "name": "Google Maps",
+            "url": "https://www.google.com/maps/about/"
+          }
+        ],
+        "jobs": [
+          {
+            "category":"求人",
+             "img":"/images/phone_icons/townwork.webp",
+            "description":"求人, アルバイト, 採用, 仕事探し",
+            "name": "タウンワーク",
+            "url": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://townwork.net/&ved=2ahUKEwjOjqies9SSAxX2rlYBHZuEDGkQFnoECCQQAQ&usg=AOvVaw2BYHNiukSsORxKny_Z5rMw"
+          },
+          {
+            "category":"求人",
+            "img":"/images/phone_icons/timee.webp",
+            "description":"求人, 単発, 短期, シフト",
+            "name": "タイミー",
+            "url": "https://timee.co.jp"
+          },
+          {
+            "category":"求人",
+            "img":"/images/phone_icons/mynavi_ryugakusei.webp",
+            "description":"留学生, 求人, アルバイト, ビザ",
+            "name": "マイナビ留学生",
+            "url": "https://baito.mynavi.jp/contents/internationalstudent/ja/"
+          }
+        ],
+        "language": [
+          {
+            "category":"語学",
+            "img":"/images/phone_icons/todaii_japanese.webp",
+            "description":"日本語, ニュース, 読解, JLPT, 勉強",
+            "name": "Todaii Japanese",
+            "url": "https://japanese.todaiinews.com"
+          },
+          {
+            "category":"語学",
+            "img":"/images/phone_icons/mazii.webp",
+            "description":"辞書, 漢字, 語彙, 翻訳, 勉強",
+            "name": "Mazii辞書",
+            "url": "https://mazii.net"
+          }
+        ],
+        "housing": [
+          {
+            "category":"住まい",
+            "img":"/images/phone_icons/summo_jp.webp",
+            "description":"賃貸, アパート, 住宅, 不動産",
+            "name": "SUUMO",
+            "url": "https://suumo.jp/edit/app/"
+          },
+          {
+            "category":"住まい",
+            "img":"/images/phone_icons/agoda.webp",
+            "description":"ホテル, 予約, 旅行, 宿泊, 割引",
+            "name": "Agoda",
+            "url": "https://www.agoda.com/ja-jp/appdownload?ds=Stt5DT4i7aCByAVT"
+          }
+        ],
+        "administrative": [
+          {
+            "category":"行政",
+            "img":"/images/phone_icons/ki-re-i.webp",
+            "description":"証明写真, ビザ, 書類, ボックス",
+            "name": "Ki-Re-Ri証明写真",
+            "url": "https://www.dnpphoto.jp/products/iphone.html"
+          }
+        ],
+        "printing": [
+          {
+            "category":"印刷",
+            "img":"/images/phone_icons/multycopy.webp",
+            "description":"印刷, コピー, コンビニ",
+            "name": "マルチコピー",
+            "url": "https://www.printing.ne.jp"
+          },
+          {
+            "category":"印刷",
+            "img":"/images/phone_icons/printsmash.webp",
+            "description":"印刷, コピー, コンビニ, シャープ",
+            "name": "PrintSmash",
+            "url":"https://www.lawson.co.jp/service/others/multicopy/"
+          }
+        ],
+        "media": [
+          {
+            "category":"メディア",
+            "img":"/images/phone_icons/nhk_radio.webp",
+            "description":"ラジオ, ニュース, 生放送, 日本語, 配信",
+            "name": "NHKラジオ",
+            "url": "https://www.nhk.or.jp/radio/info/app.html"
+          },
+          {
+            "category":"メディア",
+            "img":"/images/phone_icons/nhk_world_japan.webp",
+            "description":"ニュース, 国際, 英語, メディア",
+            "name": "NHK World Japan",
+            "url": "https://www3.nhk.or.jp/nhkworld/en/app/"
+          }
+        ],
+        "payment": [
+          {
+            "category":"支払い",
+            "img":"/images/phone_icons/paypay.webp",
+            "description":"キャッシュレス, QR, ウォレット, 決済",
+            "name": "PayPay",
+            "url": "https://paypay.ne.jp"
+          },
+          {
+            "category":"支払い",
+            "img":"/images/phone_icons/line_pay.webp",
+            "description":"モバイル決済, ウォレット, QR, LINE",
+            "name": "LINE Pay",
+            "url": "https://pay.line.me/portal/global/apps/line"
+          }
+        ],
+        "delivery": [
+          {
+            "category":"配送",
+            "img":"/images/phone_icons/yamato.webp",
+            "description":"配送, 荷物, 追跡, 発送",
+            "name": "クロネコヤマト",
+            "url": "https://www.kuronekoyamato.co.jp/ytc/campaign/app2015/lp_001.html"
+          },
+          {
+            "category":"配送",
+            "img":"/images/phone_icons/sagawa.webp",
+            "description":"配送, 発送, 追跡, 物流, 速達",
+            "name": "佐川急便",
+            "url": "https://www.sagawa-exp.co.jp/english/customer/"
+          }
+
+        ],
+        "buy_cheap": [
+          {
+            "category":"格安購入",
+            "img":"/images/phone_icons/mercari.webp",
+            "description":"中古, フリマ, 再販, お得",
+            "name": "メルカリ",
+            "url": "https://jp.mercari.com"
+          },
+          {
+            "category":"格安購入",
+            "img":"/images/phone_icons/yahoo_auctions.webp",
+            "description":"オークション, 入札, 中古, お得",
+            "name": "Yahoo!オークション",
+            "url": "https://auctions.yahoo.co.jp/topic/mobile/app/promo/"
+          },
+          {
+            "category":"格安購入",
+            "img":"/images/phone_icons/rakuten.webp",
+            "description":"通販, マーケット, EC, お得",
+            "name": "楽天市場",
+            "url": "https://www.rakuten.co.jp/"
+          },
+          {
+            "category":"格安購入",
+            "img":"/images/phone_icons/second_street.webp",
+            "description":"中古, 古着, リサイクル, 店舗",
+            "name": "セカンドストリート",
+            "url": "https://www.2ndstreet.jp/guide/recruitment#app_area"
+          },
+          {
+            "category":"格安購入",
+            "img":"/images/phone_icons/book_off.webp",
+            "description":"中古本, ゲーム, リサイクル, 電子機器",
+            "name": "ブックオフ",
+            "url": "https://www.bookoff.co.jp/members/"
+          },
+          {
+            "category":"格安購入",
+            "img":"/images/phone_icons/daiso.webp",
+            "description":"100円, 格安, 生活用品, 日用品",
+            "name": "ダイソー",
+            "url": "https://www.daiso-sangyo.co.jp/app"
+          }
+        ]
+      }
+
+    }
+  },
+
+
+  "chapter4": {
+
+  "index": [
+    "学校生活",
+    "アルバイト"
+  ],
+    "exams_warning_target": {
+      "ja": "専門学校や大学では60％以上、または平均点が求められることが多いです。",
+      "en": "Specialized schools and universities often require an overall average or scores above 60%.",
+      "fr": "Dans les écoles spécialisées et les universités, une moyenne générale ou des notes supérieures à 60 % sont souvent exigées."
+    },
+    "parttime_warning_target": {
+      "ja": "違反すると：行政処分、ビザの取消の可能性があります。",
+      "en": "Any excess or undeclared work may lead to administrative penalties or visa revocation.",
+      "fr": "Tout dépassement ou travail non déclaré peut entraîner des sanctions administratives ou le retrait du visa."
+    },
+    "list_titles": {
+      "ja": ["必ず：", "必ず:", "その他のルール：", "その他のルール:", "禁止されている仕事：", "禁止されている仕事:"],
+      "en": ["It is therefore essential to:", "Other common rules include:", "Certain jobs are prohibited, including:"],
+      "fr": ["Il est indispensable de :", "Autres règles courantes :", "Certains emplois sont interdits, notamment :", "Certains emplois sont interdits, notamment:"]
+    },
+
+  "school_life": {
+    "img": "images/chapters/chapter4/JA/chapter4_back1_ja.webp",
+    "description": "日本の学校生活は、明確なルールに基づいて成り立っています。\n中には暗黙の決まりもありますが、厳しく守られています。\n\n最初から理解しておくことで、学業面だけでなく、将来の手続きや在留資格に関する問題も防ぐことができます。",
+  "teacher_relations": {
+    "title": "先生との関係",
+    "description": "基本的なルールは常識的なものですが、日本では特に重視されます。\n尊重、礼儀、態度は常に見られています。\n\n求められること：\n- 先生と会ったらあいさつをする\n- 丁寧で礼儀正しく話す\n- 落ち着いた態度で接する\n\n直接担当でない先生に対しても、あいさつをするのが一般的です。\n\n感謝の言葉は非常に重要です。\nそれはあなたの真面目さや意欲を示します。\n\nMicrosoft Teams やメールなどの文章でのやり取りでは、日本の形式を守る必要があります。\n\nメッセージには必ず：\n- 分かりやすい件名\n- 文の最初に先生の名前（例：「〇〇先生へ」）\n- 「お世話になっております。」などの定型表現\n\nこれらの表現は、学校だけでなく、日本で働く際にも不可欠です。\n\n最後には、感謝を伝える丁寧な締めの言葉を入れましょう。"
+  },
+
+  "class_rules": {
+    "title": "授業中の基本ルール",
+    "description": "学校によってルールは異なりますが、共通している点も多くあります。\n\n授業では、学生の一人が担当して：\n- 欠席者を確認する\n- 書類を先生に提出する\n\nまた、その学生は「起立」と言って、次の場面で立つよう促します：\n- 授業開始時\n- 授業終了時\n\n時間厳守は絶対です。必ず：\n- 遅刻の理由を伝える\n- 欠席の連絡をする\n\n遅刻が分かっている場合は、学校の指定するシステムで事前に先生へ連絡しましょう。\n電車の遅延の場合は、遅延証明書(ちえんしょうめいしょ)を駅で受け取ることができます。\n体調不良の場合は、医師の診察を受け、診断書(しんだんしょ)を学校に提出しましょう。\n\nその他のルール：\n- スマートフォンはマナーモード\n- 無断での録音は禁止\n- 設備や教室を大切に使う\n- 積極的に参加し礼儀を守る"  },
+
+  "exams": {
+    "title": "試験",
+    "description": "試験に合格することは、次の学年へ進み卒業するために必要です。\n合格基準は学校によって異なります。\n語学学校では70％が基準となる場合があります。\n専門学校や大学では60％以上、または平均点が求められることが多いです。\n\n評価には：\n- 課題の提出率\n- 試験への出席\n- 全体の出席率(多くの場合85％以上)。",
+    "warning":"学校によっては、すべての科目に合格する必要があります。\n一科目でも不合格の場合、留年になることがあります。\n\n学校によっては留年が認められない場合もあり、ビザ期間に影響する可能性があります。"
+  }
+},
+
+  "part_time_work": {
+    "img": "images/chapters/chapter4/JA/chapter4_back2_ja.webp",
+    "description": "学生ビザ申請時に資格外活動許可を申請していることを前提とします。\nこの許可は在留カードの裏面に記載されています。\n原則として週28時間まで働くことができます。\nこの時間を超えてはいけません。\n違反すると行政処分、ビザの取消の可能性があります。\n\n交通費は雇用主が一部または全額を支給することがあります。\n学校と同じ路線の場合は大きなメリットになります。\n\n禁止されている仕事：\n- ギャンブル関連施設\n- ナイトバーや風俗関連\n- 特定の深夜業務",
+    "warning":"日本では週は日曜日から始まります。\n複数のアルバイトをしている場合は合計時間に注意してください。"
+  }
+
+}
+,
+
+
+
+
+
+  "chapter5": {
+    "index": [
+      "病院に行く",
+      "薬局の利用"
+    ],
+    "warning_anchor": {
+      "ja": "処方箋が出される",
+      "en": "if necessary",
+      "fr": "si nécessaire"
+    },
+    "items_title": {
+      "ja": "持っていくもの",
+      "en": "Items to bring",
+      "fr": "Éléments à apporter"
+    },
+    "go_to_hospital": {
+      "img": "images/chapters/chapter5/JA/chapter5_back1_ja.webp",
+      "title": "病院に行く",
+
+      "health_system": {
+        "title": "日本の医療制度を理解する",
+        "description": "日本の医療制度は、\n母国の制度と大きく違う場合があります。\n\n日本では、\n一人の医師にすべて相談するよりも、\n症状ごとに専門の医師を受診する\nという仕組みが一般的です。\n\n迷った場合は、まず次の施設から始めることができます。\n\nクリニック・病院\n一般的な診察を行い、必要に応じて専門医を紹介します。\n\n規模の大きい病院は、\n総合病院（そうごうびょういん）と呼ばれることが多いです。"
+      },
+     "medical_departments": {
+  "title": "痛みの場所ごとに選ぶ診療科",
+  "list": [
+    {
+      "department": "総合病院",
+      "description": "複数の診療科がある大規模医療機関",
+      "concern": "全体的な不調、原因が分からない症状"
+    },
+    {
+      "department": "内科",
+      "description": "発熱や体調不良を診る科",
+      "concern": "発熱、だるさ、原因不明の体調不良"
+    },
+    {
+      "department": "脳神経内科",
+      "description": "脳や神経の症状を診る科",
+      "concern": "頭、脳、頭痛、めまい"
+    },
+    {
+      "department": "眼科",
+      "description": "視力や目の異常を診る科",
+      "concern": "目"
+    },
+    {
+      "department": "耳鼻咽喉科",
+      "description": "耳・鼻・のどの専門診療科",
+      "concern": "耳、鼻、のど"
+    },
+    {
+      "department": "歯科",
+      "description": "歯や口腔内の治療を行う科",
+      "concern": "歯、口"
+    },
+    {
+      "department": "整形外科",
+      "description": "骨や関節、筋肉を診る科",
+      "concern": "首、肩、腕、背中、腰、脚、関節"
+    },
+    {
+      "department": "循環器内科",
+      "description": "心臓や血管の症状を診る科",
+      "concern": "心臓、胸の痛み、動悸"
+    },
+    {
+      "department": "呼吸器内科",
+      "description": "肺や呼吸器の疾患を診る科",
+      "concern": "肺、呼吸、長引く咳"
+    },
+    {
+      "department": "消化器内科",
+      "description": "胃腸や肝臓などを診る科",
+      "concern": "胃、腸、肝臓、胆のう"
+    },
+    {
+      "department": "腎臓内科",
+      "description": "腎臓や尿の異常を診る科",
+      "concern": "腎臓、尿の異常"
+    },
+    {
+      "department": "皮膚科",
+      "description": "皮膚トラブルを専門に診る科",
+      "concern": "皮膚、かゆみ、発疹"
+    },
+    {
+      "department": "心療内科",
+      "description": "ストレス関連症状を診る科",
+      "concern": "ストレス、不安、睡眠の問題"
+    }
+  ]
+}
+
+,
+      "appointment": {
+        "title": "予約が必要かどうか",
+        "description": "医療機関によって異なります。\n\n予約なしで受診できるクリニックもあれば、\n事前予約が必要なクリニックもあります。\n\nこれらは、\nGoogleマップや公式サイトで簡単に確認できます。\n\n多くのクリニックでは、\nオンライン予約が可能です。\n\n場合によっては、\nLINEでの登録や予約が必要になることもあります。"
+      },
+      "first_visit": {
+      "title": "初診時の流れ（受付）",
+      "description": "初めてクリニックや病院を受診する場合、ほとんどの場合、次の内容を記入します：\n\n- 名前\n- 生年月日\n- 身長、体重\n- 既往歴\n- 現在飲んでいる薬\n\nこれは、日本の医療機関が民間運営であり、それぞれが独自に患者情報を管理しているためです。\n\n日本語が難しくても、翻訳アプリを使えば十分対応できます。\n\n受付後の流れは以下の通りです：\n\n- 順番を待つ\n- 医師の診察を受ける\n- 必要であれば処方箋が出される\n\n持っていくもの：\n\n- 保険証\n- マイナンバーカード",
+        "warning": "現在、日本では\nマイナンバーカードを保険証として利用する制度が進められています。\n\n時期によっては、\n従来の保険証が使われなくなる可能性があります。"
+
+    },
+    "vocabulary": {
+  "title": "重要な語彙",
+
+  "general_pain_title": "一般的な痛み",
+  "general_pain": [
+    "痛い（いたい）",
+    "強い痛み（つよいいたみ）",
+    "鈍い痛み（にぶいいたみ）",
+    "腫れている（はれている）",
+    "熱（ねつ）",
+    "しびれる"
+  ],
+
+  "body_parts_title": "体の部位",
+  "body_parts": [
+    "頭（あたま）",
+    "目（め）",
+    "耳（みみ）",
+    "喉（のど）",
+    "胸（むね）",
+    "背中（せなか）",
+    "腰（こし）",
+    "お腹（おなか）",
+    "足（あし）"
+  ],
+
+  "pain_expressions_title": "痛みの表現",
+  "pain_expressions": [
+    "ズキズキする",
+    "チクチクする",
+    "ヒリヒリする",
+    "ガンガンする",
+    "キリキリする",
+    "ジンジンする",
+    "ピリピリする",
+    "ムズムズする"
+  ]
+}
+
+    },
+    "pharmacy": {
+      "img": "images/chapters/chapter5/JA/chapter5_back2_ja.webp",
+      "description": "日本には、主に二種類の薬があります。\n\n-市販薬\n- 処方薬\n\n処方箋がある場合、\n薬局の専門カウンターで\n薬剤師が内容を確認し、薬を準備します。",
+      "description_2":"長期間分の処方は制限されています。\n通常、数か月分の薬を一度に受け取ることはできません。\n多くの場合、再度の診察が必要になりますが、\n保険があるため費用は比較的安く抑えられます。\n\n多くの場合：\n- クリニックが特定の薬局を案内します\n- 同じ建物内、または近くにあることが多いです\n- 処方箋を渡します\n- 支払い後、すぐに薬を受け取ります\n\nその薬局を初めて利用する場合、\n既往歴や健康状態を確認するための書類を\n記入することがあります。"
+
+    }
+  },
+
+  "highlights": {
+    "residence_card": {
+      "ja": ["在留資格の更新", "申請履歴", "修学期間全体", "特定活動", "更新の可否"],
+      "en": ["Residence status renewal", "one-year renewal", "administrative history", "full duration of your program", "特定活動", "renewable", "depends on individual circumstances"],
+      "fr": ["renouvellement du statut", "un an supplémentaire", "historique administratif", "durée totale du cursus", "trouver un emploi", "特定活動", "renouvelable", "la durée dépend de chaque situation"]
+    },
+    "chapter1": {
+      "section1": [
+        "学生証",
+        "学生割引",
+        "定期券の割引",
+        "交通費を大きく抑えられます",
+        "複数の私鉄を組み合わせる",
+        "毎月の交通費",
+        "JR線",
+        "料金には大きな差があります"
+      ],
+      "section2": [
+        "光熱費は家賃に含まれているか別か",
+        "最低契約期間",
+        "解約手数料や違約金の有無",
+        "保証金",
+        "最初の1か月分の家賃"
+      ]
+    },
+    "chapter3": [
+      "日本の交通機関",
+      "JR (Japan Railways)",
+      "比較的安く",
+      "毎日の移動",
+      "定期券",
+      "月々の交通費を大きく減らす",
+      "学生証",
+      "学生割引",
+      "大きな節約",
+      "長期的に",
+      "正式な通学ルート",
+      "交通会社の窓口",
+      "学生割引",
+      "申請したルート"
+    ],
+    "chapter3_daily_rules": [
+      "シンプルな考え方",
+      "文化や習慣",
+      "日常生活",
+      "静けさ",
+      "思いやり",
+      "地域",
+      "大切に保管"
+    ],
+    "chapter3_smartphone": [
+      "欠かせない存在",
+      "滞在期間",
+      "SIMカード",
+      "eSIM",
+      "ビザ",
+      "日本の通信会社",
+      "契約期間"
+    ],
+    "chapter4": [
+      "起立",
+      "遅延証明書",
+      "診断書",
+      "将来のビザ申請",
+      "70％",
+      "60％",
+      "85％",
+      "資格外活動許可",
+      "ビザの取消"
+    ],
+    "chapter5": [
+      "専門クリニック",
+      "一般医",
+      "総合病院",
+      "専門医",
+      "予約なし受診",
+      "予約",
+      "Googleマップ",
+      "公式サイト",
+      "オンライン予約",
+      "LINE",
+      "処方箋",
+      "市販薬",
+      "処方薬",
+      "すぐに",
+      "医療情報フォーム",
+      "保険証"
+    ]
+  }
+}
