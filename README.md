@@ -24,7 +24,7 @@ This was my first full website project, from planning and structure to multiling
 - HTML, CSS, JavaScript (static site, no framework)
 - JSON-based content for multilingual support (Japanese, English, French)
 - Hosted with GitHub Pages
-## Live site
+## Website
  
 https://hochadamas.github.io/Ryugaku-Challenger/
  
