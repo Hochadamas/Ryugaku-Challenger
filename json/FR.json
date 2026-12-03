@@ -176,7 +176,8 @@
       "fr": "https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/1x1/fr.svg"
     },
     "cookie_aria_label": { "ja": "クッキー同意", "en": "Cookie Consent", "fr": "Consentement cookies" },
-    "cookie_accept_label": { "ja": "同意する", "en": "Accept", "fr": "Accepter" }
+    "cookie_accept_label": { "ja": "同意する", "en": "Accept", "fr": "Accepter" },
+    "cookie_decline_label": { "ja": "同意しない", "en": "Decline", "fr": "Refuser" }
   },
 
 "chapter_prev": ["Chapitre précédent"],
@@ -194,11 +195,7 @@
     "hero_title": "La vie au Japon - Volume 1 : Le commencement",
     "presentation_title": "Ryugaku Challengers, bienvenue ! Votre guide pour vivre au Japon",
     "presentation": "Rendre la vie au Japon plus simple, plus sûre et plus agréable.",
-    "description": "Ce site est un guide destiné aux étudiants étrangers vivant au Japon.\nLa vie au Japon peut être passionnante, mais elle soulève aussi de nombreuses questions et inquiétudes.\nIci, nous expliquons de manière simple et claire les points importants auxquels il faut faire attention.\nConsidérez ce site comme le début de votre aventure au pays du Soleil-Levant.",
-    "visitor_count": {
-      "label": "Visiteurs",
-      "api": "https://api.countapi.xyz/hit/ryugakuchallenger.com/visitors"
-    }
+    "description": "Ce site est un guide destiné aux étudiants étrangers vivant au Japon.\nLa vie au Japon peut être passionnante, mais elle soulève aussi de nombreuses questions et inquiétudes.\nIci, nous expliquons de manière simple et claire les points importants auxquels il faut faire attention.\nConsidérez ce site comme le début de votre aventure au pays du Soleil-Levant."
   },
   "intro": {
     "title": "Prologue",
@@ -558,6 +555,11 @@
 
 
   "chapter3": {
+    "smartphone_warning_target": {
+      "ja": "日本の通信会社と契約する選択肢もあります。",
+      "en": "If your visa is long-term, you may consider signing a contract with a Japanese mobile carrier.",
+      "fr": "Si ton visa est plus long, il peut être intéressant de souscrire à un abonnement chez un opérateur japonais."
+    },
     "index": [
       "Les transports ",
       "Les règles et attitudes du quotidien",

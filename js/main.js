@@ -112,7 +112,7 @@ const highlightInElement = (element, regex) => {
     const parent = node.parentElement;
     if (!parent) continue;
     if (parent.closest(".housing-tip, .housing-warning")) continue;
-    if (node.nodeValue && regex.test(node.nodeValue)) {
+    if (node.nodeValue && node.nodeValue.search(regex) !== -1) {
       textNodes.push(node);
     }
   }
@@ -137,108 +137,50 @@ const highlightInElement = (element, regex) => {
   });
 };
 
-const applyChapter1Highlights = (phrasesBySection, lang) => {
-  const normalized = getHighlightPhrases("chapter1", lang) || phrasesBySection || {};
-  const section1Phrases = normalized?.section1 || [];
-  const section2Phrases = normalized?.section2 || [];
-  if (!section1Phrases.length && !section2Phrases.length) return;
-  const section1 = document.getElementById("section-content-1");
-  const section2 = document.getElementById("section-content-2");
-
-  if (section1 && section1Phrases.length) {
-    const re1 = buildRegexFromPhrases(section1Phrases);
-    section1
-      .querySelectorAll(
-        ".housing-description, .housing-detail-text, .housing-description-text, .housing-detail-item"
-      )
-      .forEach((el) => {
-        highlightInElement(el, re1);
-      });
-  }
-
-  if (section2 && section2Phrases.length) {
-    const re2 = buildRegexFromPhrases(section2Phrases);
-    section2
-      .querySelectorAll(
-        ".housing-description, .housing-detail-text, .housing-description-text, .housing-detail-item"
-      )
-      .forEach((el) => {
-        highlightInElement(el, re2);
-      });
-  }
-};
-
-// Highlight phrases are now loaded from JSON files (translations.highlights)
-// Helper to get highlight phrases for a specific chapter
+// Highlight phrases come from translations.highlights
 const getHighlightPhrases = (chapterKey, lang) => {
-  if (!translations?.highlights?.[chapterKey]) return [];
-  const data = translations.highlights[chapterKey];
-  // Handle different data structures
+  const data = translations?.highlights?.[chapterKey];
+  if (!data) return [];
   if (Array.isArray(data)) return data;
   if (data[lang]) return data[lang];
-  // For chapter1 which has section1/section2
-  if (chapterKey === 'chapter1') {
-    return { section1: data.section1 || [], section2: data.section2 || [] };
-  }
+  // chapter1 is split by section instead of by language
+  if (chapterKey === "chapter1") return { section1: data.section1 || [], section2: data.section2 || [] };
   return [];
 };
 
-const applyChapter3Highlights = (phrasesByLang, lang) => {
-  const phrases = getHighlightPhrases("chapter3", lang) || phrasesByLang?.[lang] || [];
-  if (!phrases.length) return;
-  const section0 = document.getElementById("section-content-0");
-  if (!section0) return;
-
-  const re = buildRegexFromPhrases(phrases, "gi");
-  section0
-    .querySelectorAll(
-      ".housing-description, .housing-detail-text, .housing-description-text, .housing-detail-item"
-    )
+const highlightSection = (id, phrases, flags = "gi", skipSelector = null) => {
+  const section = byId(id);
+  if (!section || !phrases?.length) return;
+  const re = buildRegexFromPhrases(phrases, flags);
+  section
+    .querySelectorAll(".housing-description, .housing-detail-text, .housing-description-text, .housing-detail-item")
     .forEach((el) => {
+      if (skipSelector && el.closest(skipSelector)) return;
       highlightInElement(el, re);
     });
 };
 
-const applyChapter4Highlights = (phrasesByLang, lang) => {
-  const phrases = getHighlightPhrases("chapter4", lang) || phrasesByLang?.[lang] || [];
-  if (!phrases.length) return;
-  const re = buildRegexFromPhrases(phrases, "gi");
-  ["section-content-0", "section-content-1"].forEach((id) => {
-    const section = document.getElementById(id);
-    if (!section) return;
-    section
-      .querySelectorAll(
-        ".housing-description, .housing-detail-text, .housing-description-text, .housing-detail-item"
-      )
-      .forEach((el) => {
-        highlightInElement(el, re);
-      });
-  });
+const applyChapter1Highlights = (lang) => {
+  const phrases = getHighlightPhrases("chapter1", lang);
+  highlightSection("section-content-1", phrases.section1, "g");
+  highlightSection("section-content-2", phrases.section2, "g");
 };
 
-const applyChapter5Highlights = (phrasesByLang, lang) => {
-  const phrases = getHighlightPhrases("chapter5", lang) || phrasesByLang?.[lang] || [];
-  if (!phrases.length) return;
-  const re = buildRegexFromPhrases(phrases, "gi");
-  ["section-content-0", "section-content-1"].forEach((id) => {
-    const section = document.getElementById(id);
-    if (!section) return;
-    section
-      .querySelectorAll(
-        ".housing-description, .housing-detail-text, .housing-description-text, .housing-detail-item"
-      )
-      .forEach((el) => {
-        if (
-          el.closest(
-            ".chapter5-medical-main, .chapter5-vocabulary-main, .chapter5-mini-grid, .chapter5-mini-card, .pros-section, .cons-section"
-          )
-        ) {
-          return;
-        }
-        highlightInElement(el, re);
-      });
-  });
-};
+const applyChapter3Highlights = (lang) =>
+  highlightSection("section-content-0", getHighlightPhrases("chapter3", lang));
+
+const applyChapter4Highlights = (lang) =>
+  ["section-content-0", "section-content-1"].forEach((id) => highlightSection(id, getHighlightPhrases("chapter4", lang)));
+
+const applyChapter5Highlights = (lang) =>
+  ["section-content-0", "section-content-1"].forEach((id) =>
+    highlightSection(
+      id,
+      getHighlightPhrases("chapter5", lang),
+      "gi",
+      ".chapter5-medical-main, .chapter5-vocabulary-main, .chapter5-mini-grid, .chapter5-mini-card, .pros-section, .cons-section"
+    )
+  );
 
 /* =========================
    LANGUAGE
@@ -314,7 +256,6 @@ function applyTranslations() {
 
   renderChapters();
   renderLinks();
-  updateVisitorCount();
   propagateLangOnInternalLinks();
 }
 
@@ -387,35 +328,6 @@ function injectHreflangLinks() {
   defaultLink.setAttribute("data-seo-hreflang", "1");
   head.appendChild(defaultLink);
 }
-
-async function updateVisitorCount() {
-  const el = byId("visitor-count");
-  if (!el || !translations) return;
-
-  const label = getNestedValue(translations, "index.visitor_count.label");
-  const api = getNestedValue(translations, "index.visitor_count.api");
-
-  console.log("Visitor API:", api); // ← debug ici
-
-  const setDisplay = (count) => {
-    const value = count ?? "—";
-    el.textContent = label ? `${label} : ${value}` : `${value}`;
-  };
-
-  setDisplay("—");
-  if (!api) return;
-
-  try {
-    const response = await fetch(api);
-    if (!response.ok) throw new Error("Visitor count API error");
-    const data = await response.json();
-    const count = Number.isFinite(data?.value) ? data.value : null;
-    setDisplay(count ?? "—");
-  } catch (_err) {
-    setDisplay("—");
-  }
-}
-
 
 /* =========================
    RENDER CONTENT
@@ -543,6 +455,7 @@ const injectCookieBanner = () => {
   banner.innerHTML = `
     <p id="cookie-consent-title" class="cookie-consent-title"></p>
     <p id="cookie-consent-text" class="cookie-consent-text"></p>
+    <button id="cookie-consent-decline" class="cookie-consent-accept" type="button"></button>
     <button id="cookie-consent-accept" class="cookie-consent-accept" type="button"></button>
   `;
   document.body.appendChild(banner);
@@ -561,6 +474,7 @@ const renderCookieBannerContent = () => {
   }
   const lang = getActiveLanguage();
   setText(byId("cookie-consent-accept"), translations?.ui?.cookie_accept_label?.[lang] || "Accept");
+  setText(byId("cookie-consent-decline"), translations?.ui?.cookie_decline_label?.[lang] || "Decline");
 };
 
 const renderPrivacyPageContent = () => {
@@ -601,13 +515,26 @@ const renderPrivacyPageContent = () => {
 
 const hasCookieConsent = () => localStorage.getItem("cookieConsent") === "accepted";
 
+// Ads (paused in each page <head>) and the tracker only run after the visitor accepts.
+const loadConsentedScripts = () => {
+  if (!hasCookieConsent() || byId("tracking-script")) return;
+  (window.adsbygoogle = window.adsbygoogle || []).pauseAdRequests = 0;
+  const tracker = document.createElement("script");
+  tracker.id = "tracking-script";
+  tracker.src = "https://tracking.bonefons.com/api/script.js";
+  tracker.dataset.siteId = "8c94b634248b";
+  document.head.appendChild(tracker);
+};
+
 const initCookieConsentBanner = () => {
   injectCookieBanner();
   const banner = byId("cookie-consent-banner");
   const acceptBtn = byId("cookie-consent-accept");
-  if (!banner || !acceptBtn) return;
+  const declineBtn = byId("cookie-consent-decline");
+  if (!banner || !acceptBtn || !declineBtn) return;
 
-  if (hasCookieConsent()) {
+  loadConsentedScripts();
+  if (localStorage.getItem("cookieConsent")) {
     banner.classList.remove("show");
     return;
   }
@@ -615,11 +542,14 @@ const initCookieConsentBanner = () => {
   banner.classList.add("show");
   if (acceptBtn.dataset.boundClick) return;
 
-  acceptBtn.addEventListener("click", () => {
-    localStorage.setItem("cookieConsent", "accepted");
+  const choose = (value) => {
+    localStorage.setItem("cookieConsent", value);
     banner.classList.remove("show");
+    loadConsentedScripts();
     injectChapterAds();
-  });
+  };
+  acceptBtn.addEventListener("click", () => choose("accepted"));
+  declineBtn.addEventListener("click", () => choose("declined"));
   acceptBtn.dataset.boundClick = "1";
 };
 
@@ -752,42 +682,9 @@ const renderChapter = (chapterNum, data, renderContentFn, applyHighlightsFn = nu
 };
 
 function renderChapter1Content() {
-  const applyHighlights = () => applyChapter1Highlights(translations?.highlights?.chapter1 || {}, getCurrentLang());
+  const applyHighlights = () => applyChapter1Highlights(getCurrentLang());
   renderChapter(1, translations?.chapter1, (data) => {
     if (!data) return;
-
-  if (data.transportation) {
-    const section0Image = byId("section-image-0");
-    if (data.transportation.img) {
-      setImage(section0Image, data.transportation.img, data.transportation.title || "");
-    }
-
-    const section0Content = byId("section-content-0");
-    if (section0Content) {
-      const desc = data.transportation.description || "";
-      const blocks = desc.split(/\n\s*\n/).filter(Boolean);
-      const descriptionHtml = blocks
-        .map((block) => `<p class="housing-description-text">${block.replace(/\n/g, "<br>")}</p>`)
-        .join("");
-      const warnings = Array.isArray(data.transportation.warnings)
-        ? data.transportation.warnings
-            .map((warning) => createWarningSpan(warning))
-            .join("")
-        : "";
-      const warningHtml = warnings ? `<div class="housing-warning-block">${warnings}</div>` : "";
-
-      section0Content.innerHTML = `
-        <div class="housing-description">
-          ${descriptionHtml}
-          ${warningHtml}
-        </div>
-      `;
-    }
-
-    chapterNavigationLayout();
-    renderChapterEndingCard(chapterNum);
-    return;
-  }
 
   /* =========================
      SECTION 0: Housing Types
@@ -922,7 +819,7 @@ function renderChapter1Content() {
 }
 
 function renderChapter5Content() {
-  const applyHighlights = () => applyChapter5Highlights(translations?.highlights?.chapter5 || {}, getCurrentLang());
+  const applyHighlights = () => applyChapter5Highlights(getCurrentLang());
   renderChapter(5, translations?.chapter5, (data) => {
     if (!data) return;
 
@@ -1271,7 +1168,7 @@ function renderChapter4Content() {
       );
     }
   }
-  }, () => applyChapter4Highlights(translations?.highlights?.chapter4 || {}, getCurrentLang()));
+  }, () => applyChapter4Highlights(getCurrentLang()));
 }
 
 function renderChapter3Content() {
@@ -1487,7 +1384,7 @@ function renderChapter3Content() {
     const smartphoneHighlightRegex = smartphoneHighlightPhrases.length
       ? buildRegexFromPhrases(smartphoneHighlightPhrases, "gi")
       : null;
-    const warningTarget = translations?.chapter3?.smartphone_warning_target?.[smartphoneLang] || "";
+    const warningTarget = translations?.chapter3?.smartphone_warning_target?.[getCurrentLang()] || "";
     let warningInserted = false;
     const phoneContractHtml = phoneContract
       ? (() => {
@@ -1672,7 +1569,7 @@ function renderChapter3Content() {
       });
     });
   }
-  }, () => applyChapter3Highlights(translations?.highlights?.chapter3 || {}, getCurrentLang()));
+  }, () => applyChapter3Highlights(getCurrentLang()));
 }
 
 function renderChapter2Content() {
@@ -2096,7 +1993,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   injectChapterAds();
 
   const langFromQuery = new URLSearchParams(window.location.search).get("lang");
-  const initialLanguage = ["ja", "en", "fr"].includes(langFromQuery) ? langFromQuery : "en";
+  const requested = langFromQuery || localStorage.getItem("preferredLanguage");
+  const initialLanguage = ["ja", "en", "fr"].includes(requested) ? requested : "en";
   await loadLanguage(initialLanguage);
   initCookieConsentBanner();
 

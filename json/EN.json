@@ -169,7 +169,8 @@
       "fr": "https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/1x1/fr.svg"
     },
     "cookie_aria_label": { "ja": "クッキー同意", "en": "Cookie Consent", "fr": "Consentement cookies" },
-    "cookie_accept_label": { "ja": "同意する", "en": "Accept", "fr": "Accepter" }
+    "cookie_accept_label": { "ja": "同意する", "en": "Accept", "fr": "Accepter" },
+    "cookie_decline_label": { "ja": "同意しない", "en": "Decline", "fr": "Refuser" }
   },
 "chapter_prev": ["Previous chapter"],
 "chapter_next": ["Next chapter"],
@@ -186,11 +187,7 @@
     "hero_title": "Life in Japan - Volume 1 : The Beginning",
     "presentation_title": "Ryugaku Challengers, Welcome! Your guide to living in Japan",
     "presentation": "Making life in Japan easier, safer, and more enjoyable.",
-    "description": "This website is a guide designed for international students living in Japan.\nLife in Japan can be exciting, but it can also come with many questions and worries.\nHere, we explain in a simple and clear way the important things you need to be aware of.\nThink of this site as the beginning of your expedition to the Land of the Rising Sun.",
-    "visitor_count": {
-      "label": "Visitors",
-      "api": "https://api.countapi.xyz/hit/ryugakuchallenger.com/visitors"
-    }
+    "description": "This website is a guide designed for international students living in Japan.\nLife in Japan can be exciting, but it can also come with many questions and worries.\nHere, we explain in a simple and clear way the important things you need to be aware of.\nThink of this site as the beginning of your expedition to the Land of the Rising Sun."
 
   },
   "intro": {
@@ -552,6 +549,11 @@
 
   "chapter3": {
 
+    "smartphone_warning_target": {
+      "ja": "日本の通信会社と契約する選択肢もあります。",
+      "en": "If your visa is long-term, you may consider signing a contract with a Japanese mobile carrier.",
+      "fr": "Si ton visa est plus long, il peut être intéressant de souscrire à un abonnement chez un opérateur japonais."
+    },
     "index": [
       "Transportation",
       "Daily rules and attitudes to know",

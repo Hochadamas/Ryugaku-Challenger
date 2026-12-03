@@ -1,1 +1,0 @@
-window.TRANSLATIONS_EN =

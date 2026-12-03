@@ -178,7 +178,8 @@
       "fr": "https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/flags/1x1/fr.svg"
     },
     "cookie_aria_label": { "ja": "クッキー同意", "en": "Cookie Consent", "fr": "Consentement cookies" },
-    "cookie_accept_label": { "ja": "同意する", "en": "Accept", "fr": "Accepter" }
+    "cookie_accept_label": { "ja": "同意する", "en": "Accept", "fr": "Accepter" },
+    "cookie_decline_label": { "ja": "同意しない", "en": "Decline", "fr": "Refuser" }
   },
 
 "chapter_prev": ["前の話へ"],
@@ -197,11 +198,7 @@
     "hero_title": "日本での生活 第1巻 : 始まり",
     "presentation_title": "留学チャレンジャー、ようこそ!日本での生活ガイド",
     "presentation": "日本での生活を、もっと安心で、もっと楽しく。",
-    "description": "このサイトは、日本で生活する留学生のためのガイドです。\n日本での生活は、楽しいことも多いですが、分からないことや不安もあります。\nこのサイトでは、日本での生活で気をつけるポイントや大切な情報を、やさしく分かりやすく紹介します。\nここから、日本での生活という冒険を一緒に始めましょう。",
-    "visitor_count": {
-      "label": "来訪者数",
-      "api": "https://api.countapi.xyz/hit/ryugakuchallenger.com/visitors"
-    }
+    "description": "このサイトは、日本で生活する留学生のためのガイドです。\n日本での生活は、楽しいことも多いですが、分からないことや不安もあります。\nこのサイトでは、日本での生活で気をつけるポイントや大切な情報を、やさしく分かりやすく紹介します。\nここから、日本での生活という冒険を一緒に始めましょう。"
   },
   "intro": {
     "title": "まえがき",
@@ -569,6 +566,11 @@
 
 
 "chapter3": {
+    "smartphone_warning_target": {
+      "ja": "日本の通信会社と契約する選択肢もあります。",
+      "en": "If your visa is long-term, you may consider signing a contract with a Japanese mobile carrier.",
+      "fr": "Si ton visa est plus long, il peut être intéressant de souscrire à un abonnement chez un opérateur japonais."
+    },
     "subtitle": "最初の試練",
     "index": [
       "日本での移動方法",
