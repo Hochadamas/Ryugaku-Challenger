@@ -596,7 +596,7 @@
         "communication": [
           {
             "category":"Communication",
-            "img":"/images/phone_icons/line.webp",
+            "img":"images/phone_icons/line.webp",
             "description":"messaging, calls, chat, social",
             "name": "LINE",
             "url": "https://line.me/"
@@ -605,7 +605,7 @@
         "transport": [
           {
             "category":"Transportation",
-            "img":"/images/phone_icons/transit_yahoo_co_jp.webp",
+            "img":"images/phone_icons/transit_yahoo_co_jp.webp",
             "description":"trains, timetable, routes, navigation",
             "name": "Yahoo! Transit",
             "url": "https://transit.yahoo.co.jp"
@@ -613,7 +613,7 @@
           },
           {
             "category":"Transportation",
-            "img":"/images/phone_icons/google_map.webp",
+            "img":"images/phone_icons/google_map.webp",
             "description":"maps, gps, navigation,routes",
             "name": "Google Maps",
             "url": "https://www.google.com/maps/about/"
@@ -622,21 +622,21 @@
         "jobs": [
           {
             "category":"Jobs",
-             "img":"/images/phone_icons/townwork.webp",
+             "img":"images/phone_icons/townwork.webp",
             "description":"jobs, part-time, baito, hiring",
             "name": "TownWork",
             "url": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://townwork.net/&ved=2ahUKEwjOjqies9SSAxX2rlYBHZuEDGkQFnoECCQQAQ&usg=AOvVaw2BYHNiukSsORxKny_Z5rMw"
           },
           {
             "category":"Jobs",
-            "img":"/images/phone_icons/timee.webp",
+            "img":"images/phone_icons/timee.webp",
             "description":"jobs, short-term, flexible, shifts",
             "name": "Timee",
             "url": "https://timee.co.jp"
           },
           {
             "category":"Jobs",
-            "img":"/images/phone_icons/mynavi_ryugakusei.webp",
+            "img":"images/phone_icons/mynavi_ryugakusei.webp",
             "description":"students, jobs, part-time, visa",
             "name": "Mynavi Ryugakusei",
             "url": "https://baito.mynavi.jp/contents/internationalstudent/ja/"
@@ -645,14 +645,14 @@
         "language": [
           {
             "category":"Language",
-            "img":"/images/phone_icons/todaii_japanese.webp",
+            "img":"images/phone_icons/todaii_japanese.webp",
             "description":"japanese, news, reading, jlpt, study",
             "name": "Todaii Japanese",
             "url": "https://japanese.todaiinews.com"
           },
           {
             "category":"Language",
-            "img":"/images/phone_icons/mazii.webp",
+            "img":"images/phone_icons/mazii.webp",
             "description":"dictionary, kanji, vocabulary, translate, study",
             "name": "Mazii",
             "url": "https://mazii.net"
@@ -661,14 +661,14 @@
         "housing": [
           {
             "category":"Housing",
-            "img":"/images/phone_icons/summo_jp.webp",
+            "img":"images/phone_icons/summo_jp.webp",
             "description":"apartment, rent, real-estate",
             "name": "SUUMO",
             "url": "https://suumo.jp/edit/app/"
           },
           {
             "category":"Housing",
-            "img":"/images/phone_icons/agoda.webp",
+            "img":"images/phone_icons/agoda.webp",
             "description":"hotels, booking, travel, deals, accommodation",
             "name": "Agoda",
             "url": "https://www.agoda.com/ja-jp/appdownload?ds=Stt5DT4i7aCByAVT"
@@ -677,7 +677,7 @@
         "administrative": [
           {
             "category":"Administrative",
-            "img":"/images/phone_icons/ki-re-i.webp",
+            "img":"images/phone_icons/ki-re-i.webp",
             "description":"id-photo, visa, documents, booth",
             "name": "Ki-Re-Ri Photo",
             "url": "https://www.dnpphoto.jp/products/iphone.html"
@@ -686,14 +686,14 @@
         "printing": [
           {
             "category":"Printing",
-            "img":"/images/phone_icons/multycopy.webp",
+            "img":"images/phone_icons/multycopy.webp",
             "description":"printing, copy, konbini",
             "name": "MultiCopy",
             "url": "https://www.printing.ne.jp"
           },
           {
             "category":"Printing",
-            "img":"/images/phone_icons/printsmash.webp",
+            "img":"images/phone_icons/printsmash.webp",
             "description":"printing, copy, konbini, sharp",
             "name": "PrintSmash",
             "url":"https://www.lawson.co.jp/service/others/multicopy/"
@@ -702,14 +702,14 @@
         "media": [
           {
             "category":"Media",
-            "img":"/images/phone_icons/nhk_radio.webp",
+            "img":"images/phone_icons/nhk_radio.webp",
             "description":"radio, news, live, japanese, streaming",
             "name": "NHK Radio",
             "url": "https://www.nhk.or.jp/radio/info/app.html"
           },
           {
             "category":"Media",
-            "img":"/images/phone_icons/nhk_world_japan.webp",
+            "img":"images/phone_icons/nhk_world_japan.webp",
             "description":"news, international, english, media",
             "name": "NHK World Japan",
             "url": "https://www3.nhk.or.jp/nhkworld/en/app/"
@@ -718,14 +718,14 @@
         "payment": [
           {
             "category":"Payment",
-            "img":"/images/phone_icons/paypay.webp",
+            "img":"images/phone_icons/paypay.webp",
             "description":"cashless, qr, wallet, payment",
             "name": "PayPay",
             "url": "https://paypay.ne.jp"
           },
           {
             "category":"Payment",
-            "img":"/images/phone_icons/line_pay.webp",
+            "img":"images/phone_icons/line_pay.webp",
             "description":"mobile-pay, wallet, qr, line",
             "name": "LINE Pay",
             "url": "https://pay.line.me/portal/global/apps/line"
@@ -734,14 +734,14 @@
         "delivery": [
           {
             "category":"Delivery",
-            "img":"/images/phone_icons/yamato.webp",
+            "img":"images/phone_icons/yamato.webp",
             "description":"delivery, parcel, tracking, shipping",
             "name": "kuroneko Yamato",
             "url": "https://www.kuronekoyamato.co.jp/ytc/campaign/app2015/lp_001.html"
           },
           {
             "category":"Delivery",
-            "img":"/images/phone_icons/sagawa.webp",
+            "img":"images/phone_icons/sagawa.webp",
             "description":"shipping, delivery, tracking, logistics, express",
             "name": "Sagawa Express",
             "url": "https://www.sagawa-exp.co.jp/english/customer/"
@@ -751,42 +751,42 @@
         "buy_cheap": [
           {
             "category":"buy cheap",
-            "img":"/images/phone_icons/mercari.webp",
+            "img":"images/phone_icons/mercari.webp",
             "description":"second-hand, marketplace, resale, deals",
             "name": "Mercari",
             "url": "https://jp.mercari.com"
           },
           {
             "category":"Buy Cheap",
-            "img":"/images/phone_icons/yahoo_auctions.webp",
+            "img":"images/phone_icons/yahoo_auctions.webp",
             "description":"auctions, bidding, resale, deals",
             "name": "Yahoo! Auctions",
             "url": "https://auctions.yahoo.co.jp/topic/mobile/app/promo/"
           },
           {
             "category":"Buy Cheap",
-            "img":"/images/phone_icons/rakuten.webp",
+            "img":"images/phone_icons/rakuten.webp",
             "description":"shopping, marketplace, ecommerce, deals",
             "name": "Rakuten Ichiba",
             "url": "https://www.rakuten.co.jp/"
           },
           {
             "category":"Buy Cheap",
-            "img":"/images/phone_icons/second_street.webp",
+            "img":"images/phone_icons/second_street.webp",
             "description":"second-hand, clothing, recycle, thrift",
             "name": "second street",
             "url": "https://www.2ndstreet.jp/guide/recruitment#app_area"
           },
           {
             "category":"Buy Cheap",
-            "img":"/images/phone_icons/book_off.webp",
+            "img":"images/phone_icons/book_off.webp",
             "description":"used-books, games, recycle, electronics",
             "name": "Book Off",
             "url": "https://www.bookoff.co.jp/members/"
           },
           {
             "category":"Buy Cheap",
-            "img":"/images/phone_icons/daiso.webp",
+            "img":"images/phone_icons/daiso.webp",
             "description":"100yen, cheap, household, daily-goods",
             "name": "Daiso",
             "url": "https://www.daiso-sangyo.co.jp/app"

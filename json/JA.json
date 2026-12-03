@@ -621,7 +621,7 @@
         "communication": [
           {
             "category":"コミュニケーション",
-            "img":"/images/phone_icons/line.webp",
+            "img":"images/phone_icons/line.webp",
             "description":"メッセージ, 通話, チャット, SNS",
             "name": "LINE",
             "url": "https://line.me/"
@@ -630,7 +630,7 @@
         "transport": [
           {
             "category":"交通",
-            "img":"/images/phone_icons/transit_yahoo_co_jp.webp",
+            "img":"images/phone_icons/transit_yahoo_co_jp.webp",
             "description":"電車, 時刻表, 乗換案内, ナビ",
             "name": "Yahoo!乗換案内",
             "url": "https://transit.yahoo.co.jp"
@@ -638,7 +638,7 @@
           },
           {
             "category":"交通",
-            "img":"/images/phone_icons/google_map.webp",
+            "img":"images/phone_icons/google_map.webp",
             "description":"地図, GPS, ナビ, ルート",
             "name": "Google Maps",
             "url": "https://www.google.com/maps/about/"
@@ -647,21 +647,21 @@
         "jobs": [
           {
             "category":"求人",
-             "img":"/images/phone_icons/townwork.webp",
+             "img":"images/phone_icons/townwork.webp",
             "description":"求人, アルバイト, 採用, 仕事探し",
             "name": "タウンワーク",
             "url": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://townwork.net/&ved=2ahUKEwjOjqies9SSAxX2rlYBHZuEDGkQFnoECCQQAQ&usg=AOvVaw2BYHNiukSsORxKny_Z5rMw"
           },
           {
             "category":"求人",
-            "img":"/images/phone_icons/timee.webp",
+            "img":"images/phone_icons/timee.webp",
             "description":"求人, 単発, 短期, シフト",
             "name": "タイミー",
             "url": "https://timee.co.jp"
           },
           {
             "category":"求人",
-            "img":"/images/phone_icons/mynavi_ryugakusei.webp",
+            "img":"images/phone_icons/mynavi_ryugakusei.webp",
             "description":"留学生, 求人, アルバイト, ビザ",
             "name": "マイナビ留学生",
             "url": "https://baito.mynavi.jp/contents/internationalstudent/ja/"
@@ -670,14 +670,14 @@
         "language": [
           {
             "category":"語学",
-            "img":"/images/phone_icons/todaii_japanese.webp",
+            "img":"images/phone_icons/todaii_japanese.webp",
             "description":"日本語, ニュース, 読解, JLPT, 勉強",
             "name": "Todaii Japanese",
             "url": "https://japanese.todaiinews.com"
           },
           {
             "category":"語学",
-            "img":"/images/phone_icons/mazii.webp",
+            "img":"images/phone_icons/mazii.webp",
             "description":"辞書, 漢字, 語彙, 翻訳, 勉強",
             "name": "Mazii辞書",
             "url": "https://mazii.net"
@@ -686,14 +686,14 @@
         "housing": [
           {
             "category":"住まい",
-            "img":"/images/phone_icons/summo_jp.webp",
+            "img":"images/phone_icons/summo_jp.webp",
             "description":"賃貸, アパート, 住宅, 不動産",
             "name": "SUUMO",
             "url": "https://suumo.jp/edit/app/"
           },
           {
             "category":"住まい",
-            "img":"/images/phone_icons/agoda.webp",
+            "img":"images/phone_icons/agoda.webp",
             "description":"ホテル, 予約, 旅行, 宿泊, 割引",
             "name": "Agoda",
             "url": "https://www.agoda.com/ja-jp/appdownload?ds=Stt5DT4i7aCByAVT"
@@ -702,7 +702,7 @@
         "administrative": [
           {
             "category":"行政",
-            "img":"/images/phone_icons/ki-re-i.webp",
+            "img":"images/phone_icons/ki-re-i.webp",
             "description":"証明写真, ビザ, 書類, ボックス",
             "name": "Ki-Re-Ri証明写真",
             "url": "https://www.dnpphoto.jp/products/iphone.html"
@@ -711,14 +711,14 @@
         "printing": [
           {
             "category":"印刷",
-            "img":"/images/phone_icons/multycopy.webp",
+            "img":"images/phone_icons/multycopy.webp",
             "description":"印刷, コピー, コンビニ",
             "name": "マルチコピー",
             "url": "https://www.printing.ne.jp"
           },
           {
             "category":"印刷",
-            "img":"/images/phone_icons/printsmash.webp",
+            "img":"images/phone_icons/printsmash.webp",
             "description":"印刷, コピー, コンビニ, シャープ",
             "name": "PrintSmash",
             "url":"https://www.lawson.co.jp/service/others/multicopy/"
@@ -727,14 +727,14 @@
         "media": [
           {
             "category":"メディア",
-            "img":"/images/phone_icons/nhk_radio.webp",
+            "img":"images/phone_icons/nhk_radio.webp",
             "description":"ラジオ, ニュース, 生放送, 日本語, 配信",
             "name": "NHKラジオ",
             "url": "https://www.nhk.or.jp/radio/info/app.html"
           },
           {
             "category":"メディア",
-            "img":"/images/phone_icons/nhk_world_japan.webp",
+            "img":"images/phone_icons/nhk_world_japan.webp",
             "description":"ニュース, 国際, 英語, メディア",
             "name": "NHK World Japan",
             "url": "https://www3.nhk.or.jp/nhkworld/en/app/"
@@ -743,14 +743,14 @@
         "payment": [
           {
             "category":"支払い",
-            "img":"/images/phone_icons/paypay.webp",
+            "img":"images/phone_icons/paypay.webp",
             "description":"キャッシュレス, QR, ウォレット, 決済",
             "name": "PayPay",
             "url": "https://paypay.ne.jp"
           },
           {
             "category":"支払い",
-            "img":"/images/phone_icons/line_pay.webp",
+            "img":"images/phone_icons/line_pay.webp",
             "description":"モバイル決済, ウォレット, QR, LINE",
             "name": "LINE Pay",
             "url": "https://pay.line.me/portal/global/apps/line"
@@ -759,14 +759,14 @@
         "delivery": [
           {
             "category":"配送",
-            "img":"/images/phone_icons/yamato.webp",
+            "img":"images/phone_icons/yamato.webp",
             "description":"配送, 荷物, 追跡, 発送",
             "name": "クロネコヤマト",
             "url": "https://www.kuronekoyamato.co.jp/ytc/campaign/app2015/lp_001.html"
           },
           {
             "category":"配送",
-            "img":"/images/phone_icons/sagawa.webp",
+            "img":"images/phone_icons/sagawa.webp",
             "description":"配送, 発送, 追跡, 物流, 速達",
             "name": "佐川急便",
             "url": "https://www.sagawa-exp.co.jp/english/customer/"
@@ -776,42 +776,42 @@
         "buy_cheap": [
           {
             "category":"格安購入",
-            "img":"/images/phone_icons/mercari.webp",
+            "img":"images/phone_icons/mercari.webp",
             "description":"中古, フリマ, 再販, お得",
             "name": "メルカリ",
             "url": "https://jp.mercari.com"
           },
           {
             "category":"格安購入",
-            "img":"/images/phone_icons/yahoo_auctions.webp",
+            "img":"images/phone_icons/yahoo_auctions.webp",
             "description":"オークション, 入札, 中古, お得",
             "name": "Yahoo!オークション",
             "url": "https://auctions.yahoo.co.jp/topic/mobile/app/promo/"
           },
           {
             "category":"格安購入",
-            "img":"/images/phone_icons/rakuten.webp",
+            "img":"images/phone_icons/rakuten.webp",
             "description":"通販, マーケット, EC, お得",
             "name": "楽天市場",
             "url": "https://www.rakuten.co.jp/"
           },
           {
             "category":"格安購入",
-            "img":"/images/phone_icons/second_street.webp",
+            "img":"images/phone_icons/second_street.webp",
             "description":"中古, 古着, リサイクル, 店舗",
             "name": "セカンドストリート",
             "url": "https://www.2ndstreet.jp/guide/recruitment#app_area"
           },
           {
             "category":"格安購入",
-            "img":"/images/phone_icons/book_off.webp",
+            "img":"images/phone_icons/book_off.webp",
             "description":"中古本, ゲーム, リサイクル, 電子機器",
             "name": "ブックオフ",
             "url": "https://www.bookoff.co.jp/members/"
           },
           {
             "category":"格安購入",
-            "img":"/images/phone_icons/daiso.webp",
+            "img":"images/phone_icons/daiso.webp",
             "description":"100円, 格安, 生活用品, 日用品",
             "name": "ダイソー",
             "url": "https://www.daiso-sangyo.co.jp/app"
